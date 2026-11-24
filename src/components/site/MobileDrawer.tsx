@@ -27,39 +27,39 @@ export function MobileDrawer({ live }: { live?: SiteChromeLiveProps }) {
         </summary>
         <ul>
           <li>
-            <Link href="/services">
+            <Link prefetch={false} href="/services">
               All services
             </Link>
           </li>
           <li>
-            <Link href="/services/road-construction-and-earthworks">
+            <Link prefetch={false} href="/services/road-construction-and-earthworks">
               Road construction and earthworks
             </Link>
           </li>
           <li className="in">
-            <Link href="/services/road-construction-and-earthworks/cabro-paving">
+            <Link prefetch={false} href="/services/road-construction-and-earthworks/cabro-paving">
               Cabro paving
             </Link>
           </li>
           <li>
-            <Link href="/services/general-construction">
+            <Link prefetch={false} href="/services/general-construction">
               General construction
             </Link>
           </li>
           <li>
-            <Link href="/services/interior-design">
+            <Link prefetch={false} href="/services/interior-design">
               Interior design
             </Link>
           </li>
           <li>
-            <Link href="/services/project-management">
+            <Link prefetch={false} href="/services/project-management">
               Project management
             </Link>
           </li>
         </ul>
       </details>
       {" "}
-      <Link className="row" href="/projects">
+      <Link prefetch={false} className="row" href="/projects">
         Projects
       </Link>
       {" "}
@@ -72,32 +72,32 @@ export function MobileDrawer({ live }: { live?: SiteChromeLiveProps }) {
         </summary>
         <ul>
           <li>
-            <Link href="/equipment/excavators">
+            <Link prefetch={false} href="/equipment/excavators">
               Excavators
             </Link>
           </li>
           <li>
-            <Link href="/equipment/graders">
+            <Link prefetch={false} href="/equipment/graders">
               Motor graders
             </Link>
           </li>
           <li>
-            <Link href="/equipment/rollers">
+            <Link prefetch={false} href="/equipment/rollers">
               Rollers and compactors
             </Link>
           </li>
           <li>
-            <Link href="/equipment/bulldozers">
+            <Link prefetch={false} href="/equipment/bulldozers">
               Bulldozers
             </Link>
           </li>
           <li>
-            <Link href="/equipment">
+            <Link prefetch={false} href="/equipment">
               All equipment
             </Link>
           </li>
           <li>
-            <Link href="/equipment#how-hire-works">
+            <Link prefetch={false} href="/equipment#how-hire-works">
               How hire works
             </Link>
           </li>
@@ -113,18 +113,18 @@ export function MobileDrawer({ live }: { live?: SiteChromeLiveProps }) {
         </summary>
         <ul>
           <li>
-            <Link href="/about">
+            <Link prefetch={false} href="/about">
               Company
             </Link>
           </li>
           <li>
-            <Link href="/about/leadership">
+            <Link prefetch={false} href="/about/leadership">
               Leadership
             </Link>
           </li>
           {showCredentials ? (
             <li>
-              <Link href="/about/credentials-and-safety">
+              <Link prefetch={false} href="/about/credentials-and-safety">
                 Credentials and safety
               </Link>
             </li>
@@ -142,27 +142,27 @@ export function MobileDrawer({ live }: { live?: SiteChromeLiveProps }) {
         </summary>
         <ul>
           <li>
-            <Link href="/insights?category=roads-and-paving">
+            <Link prefetch={false} href="/insights?category=roads-and-paving">
               Roads and paving
             </Link>
           </li>
           <li>
-            <Link href="/insights?category=equipment">
+            <Link prefetch={false} href="/insights?category=equipment">
               Equipment
             </Link>
           </li>
           <li>
-            <Link href="/insights?category=building">
+            <Link prefetch={false} href="/insights?category=building">
               Building
             </Link>
           </li>
           <li>
-            <Link href="/insights?category=planning-and-costs">
+            <Link prefetch={false} href="/insights?category=planning-and-costs">
               Planning and costs
             </Link>
           </li>
           <li>
-            <Link href="/insights">
+            <Link prefetch={false} href="/insights">
               All articles
             </Link>
           </li>
@@ -170,11 +170,11 @@ export function MobileDrawer({ live }: { live?: SiteChromeLiveProps }) {
       </details>
       ) : null}
       {" "}
-      <Link className="row" href="/contact">
+      <Link prefetch={false} className="row" href="/contact">
         Contact
       </Link>
       {" "}
-      <Link className="btn pri" href="/contact?type=project">
+      <Link prefetch={false} className="btn pri" href="/contact?type=project">
         Request a quote
       </Link>
       {" "}

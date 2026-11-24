@@ -717,7 +717,10 @@ export function buildOrganizationJsonLd(settings: SiteSettings, locations: Locat
     email: settings.contact.email,
     areaServed: [
       { '@type': 'AdministrativeArea', name: 'Meru County' },
-      { '@type': 'AdministrativeArea', name: 'Nairobi County' },
+      { '@type': 'AdministrativeArea', name: 'Tharaka-Nithi County' },
+      { '@type': 'AdministrativeArea', name: 'Isiolo County' },
+      { '@type': 'AdministrativeArea', name: 'Laikipia County' },
+      { '@type': 'AdministrativeArea', name: 'Embu County' },
       { '@type': 'Country', name: 'Kenya' },
     ],
     address: locations.map((loc) => ({
@@ -737,7 +740,7 @@ export function buildOrganizationJsonLd(settings: SiteSettings, locations: Locat
 ### 8.4 Dynamic Open Graph images for WhatsApp (`/api/og/route.tsx`)
 
 WhatsApp link previews in Kenya are a primary referral channel (`spec` 10). Every page without a dedicated 1200 × 630 photo uses `/api/og?title=...&overline=...` (`next/og` `ImageResponse`), rendering:
-- `ink-900` (`#2e2a25`) background, 8px left bar in Murram (`#c14a12`), white Shena Works logo top-left, `overline` in `#ff8f50`, `title` in Roboto Condensed 700 uppercase white (`64px`), and footer bar `shenaworksltd.com · Meru & Nairobi · +254 718 971 896`.
+- `ink-900` (`#2e2a25`) background, 8px left bar in Murram (`#c14a12`), white Shena Works logo top-left, `overline` in `#ff8f50`, `title` in Roboto Condensed 700 uppercase white (`64px`), and footer bar `shenaworksltd.com · Meru, Kenya · +254 718 971 896`.
 
 ### 8.5 Consent-gated GA4 (`src/lib/analytics.ts`)
 

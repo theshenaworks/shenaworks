@@ -55,8 +55,8 @@ export const MACHINE_FIXTURE_PROPS: MachineDetailViewProps = {
   hireTerms: [
     { term: 'Operator', value: 'Included. The machine is hired only with a Shena-trained operator' },
     { term: 'Fuel', value: 'Dry or wet rate, stated on your quote' },
-    { term: 'Transport', value: 'Low-loader mobilisation and demobilisation quoted from our Meru or Nairobi yard to your site' },
-    { term: 'Service area', value: 'Meru, Isiolo, Laikipia, Tharaka-Nithi, Nyeri, Embu, Kirinyaga, Nairobi and nationwide for longer hires' },
+    { term: 'Transport', value: 'Low-loader mobilisation and demobilisation quoted from our Meru yard to your site' },
+    { term: 'Service area', value: 'Meru County, Tharaka-Nithi, Isiolo, Laikipia, Nyeri, Embu, Kirinyaga and across Kenya by arrangement for longer hires' },
   ],
   otherMachines: [
     {

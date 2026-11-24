@@ -279,7 +279,7 @@ export const siteSettingsSeed = {
       verified: false,
     },
     {
-      value: 'Meru & Nairobi',
+      value: 'Meru, Kenya',
       label: 'Operating bases across Kenya',
       verified: false,
     },
@@ -287,10 +287,10 @@ export const siteSettingsSeed = {
 }
 
 export const homePageSeed = {
-  heroOverline: 'Roads and building contractors · Meru and Nairobi',
+  heroOverline: 'Roads and building contractors · Meru, Kenya',
   heroHeadline: 'Roads, earthworks and buildings, built with our own machines',
   heroLead:
-    'We grade, drain and pave roads, and we build homes, lounges and commercial premises across Meru, Nairobi and the rest of Kenya, from site clearing to handover.',
+    'We grade, drain and pave roads, and we build homes, lounges and commercial premises across Meru County, the Mount Kenya region and Kenya by arrangement, from site clearing to handover.',
   heroImage: {
     url: '/media/hero-roads.jpg',
     alt: 'Shena Works motor grader and vibratory roller preparing a murram road in Meru County',
@@ -345,7 +345,7 @@ export const servicesSeed: ServiceRecord[] = [
       'Access roads, grading, murram gravelling, cabro paving, culverts, storm drains and tarmac works in Meru and across Kenya, built with our own plant.',
     heroHeadline: 'Road construction, grading, drainage and paving',
     heroLead:
-      'We clear, grade, drain and surface access roads, estate roads, commercial compounds and feeder roads in Meru County, Nairobi and across Kenya, using our own earthmoving and compaction plant.',
+      'We clear, grade, drain and surface access roads, estate roads, commercial compounds and feeder roads in Meru County, the Mount Kenya region and across Kenya by arrangement, using our own earthmoving and compaction plant.',
     heroImage: {
       url: '/media/service-roads.jpg',
       alt: 'Motor grader and vibratory roller shaping a murram road formation with side drains',
@@ -356,7 +356,7 @@ export const servicesSeed: ServiceRecord[] = [
     keyFacts: [
       {
         term: 'Where we work',
-        value: 'Meru County, Nairobi and nationwide across Kenya',
+        value: 'Meru County, Mount Kenya region and across Kenya by arrangement',
       },
       {
         term: 'Typical projects',
@@ -460,7 +460,7 @@ export const servicesSeed: ServiceRecord[] = [
       {
         question: 'Can you work outside Meru County?',
         answer:
-          'Yes. Our main yard is in Meru and we also operate from Nairobi, moving our plant by low-loader to projects across Kenya.',
+          'Yes. Our yard and plant are based in Meru, and we mobilise our machines by low-loader across the Mount Kenya region and anywhere in Kenya by arrangement.',
       },
     ],
     formHeading: 'Get a quote for road works or earthworks',
@@ -478,12 +478,12 @@ export const servicesSeed: ServiceRecord[] = [
     primaryKeyword: 'cabro paving Meru',
     formType: 'project',
     ctaLabel: 'Request a cabro quote',
-    metaTitle: 'Cabro Paving Contractors in Meru & Nairobi | Shena Works',
+    metaTitle: 'Cabro Paving Contractors in Meru, Kenya | Shena Works',
     metaDescription:
-      'Heavy-duty 60mm and 80mm cabro paving in Meru and Nairobi, from subgrade compaction and kerbs to storm drainage. See our work and request a site measure.',
+      'Heavy-duty 60mm and 80mm cabro paving in Meru County and the Mount Kenya region, from subgrade compaction and kerbs to storm drainage. Request a site measure.',
     heroHeadline: 'Cabro paving for compounds, lounges, driveways and yards',
     heroLead:
-      'Cabro only stays level when the ground underneath it is properly excavated, drained and compacted. We prepare the sub-base with our own rollers and lay 60 mm and 80 mm interlocking blocks across Meru and Nairobi.',
+      'Cabro only stays level when the ground underneath it is properly excavated, drained and compacted. We prepare the sub-base with our own rollers and lay 60 mm and 80 mm interlocking blocks across Meru County and the Mount Kenya region.',
     heroImage: {
       url: '/media/service-cabro.jpg',
       alt: 'Herringbone interlocking cabro paving with concrete road kerbs and drainage channel',
@@ -603,12 +603,12 @@ export const servicesSeed: ServiceRecord[] = [
     primaryKeyword: 'building contractors Meru',
     formType: 'project',
     ctaLabel: 'Request a building quote',
-    metaTitle: 'Building Contractors in Meru & Nairobi | Shena Works',
+    metaTitle: 'Building Contractors in Meru, Kenya | Shena Works',
     metaDescription:
-      'Commercial, hospitality and residential building contractors in Meru and Nairobi. Lounges, cottages, villas, apartments and commercial premises.',
+      'Commercial, hospitality and residential building contractors in Meru County and the Mount Kenya region. Lounges, cottages, villas, apartments and commercial premises.',
     heroHeadline: 'Commercial, hospitality and residential building construction',
     heroLead:
-      'We build lounges, cottages, villas, commercial buildings and family homes in Meru and Nairobi — handling the groundworks, structural frame, masonry, roofing, services and finishes under one contract.',
+      'We build lounges, cottages, villas, commercial buildings and family homes in Meru County and the Mount Kenya region — handling the groundworks, structural frame, masonry, roofing, services and finishes under one contract.',
     heroImage: {
       url: '/media/service-building.jpg',
       alt: 'Reinforced concrete frame and natural stone masonry building construction in Meru',
@@ -737,10 +737,10 @@ export const servicesSeed: ServiceRecord[] = [
     ctaLabel: 'Request a consultation',
     metaTitle: 'Interior Design & Commercial Fit-Out in Meru | Shena Works',
     metaDescription:
-      'Interior design and turnkey fit-outs for lounges, restaurants, hotels, offices and homes in Meru and Nairobi. Space planning, lighting, joinery and finishes.',
+      'Interior design and turnkey fit-outs for lounges, restaurants, hotels, offices and homes in Meru County and the Mount Kenya region. Space planning, lighting, joinery and finishes.',
     heroHeadline: 'Interior design and fit-out for hospitality, commercial and residential spaces',
     heroLead:
-      'We plan layouts, choose durable materials, design lighting and build custom joinery and finishes for lounges, restaurants, cottages, offices and homes in Meru and Nairobi.',
+      'We plan layouts, choose durable materials, design lighting and build custom joinery and finishes for lounges, restaurants, cottages, offices and homes in Meru County and the Mount Kenya region.',
     heroImage: {
       url: '/media/service-interior.jpg',
       alt: 'Hospitality lounge interior with custom lighting, joinery and flooring in Meru',
@@ -860,9 +860,9 @@ export const servicesSeed: ServiceRecord[] = [
     primaryKeyword: 'construction project management Kenya',
     formType: 'consultation',
     ctaLabel: 'Request a consultation',
-    metaTitle: 'Construction Project Management in Meru & Nairobi | Shena Works',
+    metaTitle: 'Construction Project Management in Meru, Kenya | Shena Works',
     metaDescription:
-      'On-site construction project management in Meru and Nairobi: scheduling, contractor coordination, quality inspections, cost control and handover.',
+      'On-site construction project management in Meru County and the Mount Kenya region: scheduling, contractor coordination, quality inspections, cost control and handover.',
     heroHeadline: 'Construction project management and site supervision',
     heroLead:
       'For developers and property owners who want experienced eyes on site every day — managing the programme, checking materials and workmanship, controlling variations and reporting clearly.',
@@ -989,7 +989,7 @@ export const servicesSeed: ServiceRecord[] = [
     ctaLabel: 'Request a consultation',
     metaTitle: 'Architectural Design & Building Consultancy in Meru | Shena Works',
     metaDescription:
-      'Architectural planning, 2D working drawings, 3D visualisations, site feasibility and county approval coordination in Meru and Nairobi.',
+      'Architectural planning, 2D working drawings, 3D visualisations, site feasibility and county approval coordination in Meru County and the Mount Kenya region.',
     heroHeadline: 'Architectural planning, working drawings and site feasibility',
     heroLead:
       'Practical architectural design and working drawings coordinated with structural engineering and real construction costs from the start.',
@@ -1062,7 +1062,7 @@ export const servicesSeed: ServiceRecord[] = [
     ctaLabel: 'Request an estimate',
     metaTitle: 'Bills of Quantities & Construction Estimating | Shena Works',
     metaDescription:
-      'Itemised Bills of Quantities (BoQ), quantity takeoffs, construction cost estimates, tender preparation and interim valuations in Meru and Nairobi.',
+      'Itemised Bills of Quantities (BoQ), quantity takeoffs, construction cost estimates, tender preparation and interim valuations in Meru County and the Mount Kenya region.',
     heroHeadline: 'Bills of quantities, quantity takeoffs and construction cost estimates',
     heroLead:
       'Know what your road or building will cost before work starts on site — itemised quantities of materials, plant and labour that let you budget accurately and compare quotes fairly.',
@@ -1405,7 +1405,7 @@ export const equipmentCategoriesSeed: EquipmentCategoryRecord[] = [
       'Deep excavations, trenching, culvert laying, rock/quarry loading, dam digging and site clearing.',
     intro: [
       'Whether you are digging pad foundations for a commercial building, excavating culvert trenches along an access road, desilting a water pan or loading murram tippers, output depends on having a well-maintained excavator and an operator who knows how to dig cleanly to level.',
-      'We hire out our excavators with trained operators from our Meru yard to projects across Meru County, Mount Kenya East, Nairobi and nationwide.',
+      'We hire out our excavators with trained operators from our Meru yard to projects across Meru County, the Mount Kenya region and across Kenya by arrangement.',
     ],
     uses: [
       {
@@ -1600,10 +1600,10 @@ export const defaultHireTerms = {
   operator: 'Included — machine is hired only with a Shena-trained operator',
   fuel: '[CONFIRM: Dry rate (client supplies diesel on site) or wet rate option]',
   transport:
-    'Low-loader mobilisation and demobilisation quoted from Meru or Nairobi yard to your site',
+    'Low-loader mobilisation and demobilisation quoted from our Meru yard to your site',
   minimumHire: '[CONFIRM: e.g. 1 day (8 working hours)]',
   serviceArea:
-    'Meru, Isiolo, Laikipia, Tharaka-Nithi, Nyeri, Embu, Kirinyaga, Nairobi and nationwide for longer hires',
+    'Meru County, Tharaka-Nithi, Isiolo, Laikipia, Nyeri, Embu, Kirinyaga and across Kenya by arrangement for longer hires',
 }
 
 export const machinesSeed: MachineRecord[] = [
@@ -1834,7 +1834,7 @@ export const teamSeed: TeamRecord = {
   name: 'Newton M. Muthee',
   role: 'Managing Director',
   summary:
-    "Newton leads Shena Works Limited's road, building and equipment operations from Meru and Nairobi, combining public-sector road inspection experience with hands-on hospitality and commercial site management.",
+    "Newton leads Shena Works Limited's road, building and equipment operations from Meru, combining public-sector road inspection experience with hands-on hospitality and commercial site management.",
   portrait: {
     url: '/media/newton-portrait.jpg',
     alt: 'Newton M. Muthee, Managing Director of Shena Works Limited',
@@ -1843,7 +1843,7 @@ export const teamSeed: TeamRecord = {
   phone: '+254718971896',
   email: 'shenaworksltd@gmail.com',
   bio: [
-    'Newton M. Muthee is the Managing Director of Shena Works Limited, where he oversees road construction, earthworks, commercial and residential building works, and heavy plant operations across Meru, Nairobi and the wider region.',
+    'Newton M. Muthee is the Managing Director of Shena Works Limited, where he oversees road construction, earthworks, commercial and residential building works, and heavy plant operations across Meru County, the Mount Kenya region and Kenya by arrangement.',
     'Before founding Shena Works, Newton worked on both sides of the construction table — as a site manager delivering commercial and hospitality builds and as a public-sector roads inspector checking contractor compliance. From February 2020 to February 2021 he served as Site Project Manager for Dukes Limited in Meru County, supervising the workforce, materials, subcontractors and quality control on hospitality developments including Dukes Cottages, Restaurant & Garden. From February 2021 to January 2022 he worked as a Roads Inspector with the Kenya Urban Roads Authority (KURA), inspecting urban road construction, drainage structures, grading and asphalt works against KURA engineering and safety standards.',
     'On every Shena Works project, Newton remains closely involved from initial site inspection and estimating through to final compaction, snagging and handover.',
   ],
@@ -1852,9 +1852,9 @@ export const teamSeed: TeamRecord = {
       period: 'September 2024 – Present',
       role: 'Managing Director',
       organisation: 'Shena Works Limited',
-      location: 'Meru & Nairobi',
+      location: 'Meru',
       summary:
-        'Directs road and building construction projects, client relations, estimating, procurement and heavy equipment fleet operations across Meru and Nairobi.',
+        'Directs road and building construction projects, client relations, estimating, procurement and heavy equipment fleet operations across Meru County and the Mount Kenya region.',
     },
     {
       period: 'February 2021 – January 2022',
@@ -1997,44 +1997,6 @@ export const locationsSeed: LocationRecord[] = [
         question: 'Can we visit your Meru office or see completed projects nearby?',
         answer:
           'Yes. Call or WhatsApp us on +254 718 971 896 to book a time at our office or arrange a visit to a completed reference site in Meru such as The Black Perch Lounge or The Pin Hideout.',
-      },
-    ],
-  },
-  {
-    slug: 'nairobi',
-    town: 'Nairobi',
-    county: 'Nairobi County',
-    _status: 'draft',
-    primaryKeyword: 'contractors Nairobi',
-    metaTitle: 'Building and Road Contractors in Nairobi | Shena Works',
-    metaDescription:
-      "Shena Works Limited's Nairobi office: commercial and residential building construction, cabro paving, interior fit-outs, civil works and plant hire.",
-    heroHeadline: 'Building, paving and civil contractors in Nairobi',
-    heroLead:
-      'From our Nairobi office we handle residential and commercial building construction, cabro compounds, interior fit-outs, road works and project management across Nairobi, Kiambu, Machakos and Kajiado.',
-    heroImage: {
-      url: '/media/cta-site.jpg',
-      alt: 'Shena Works building and civil engineering operations in Nairobi',
-      caption: 'Commercial and residential construction across Nairobi and surrounding counties.',
-    },
-    address: 'Nairobi, Kenya',
-    directionsUrl: 'https://www.google.com/maps/search/?api=1&query=Nairobi+Kenya',
-    phone: '+254 718 971 896',
-    email: 'shenaworksltd@gmail.com',
-    hours: 'Monday – Friday 8:00 am – 5:00 pm',
-    intro: [
-      'Our Nairobi office serves commercial clients, property developers and homeowners across Nairobi and the surrounding metropolitan counties, as well as Nairobi-based clients who are developing land or hospitality projects in Meru and Mount Kenya.',
-    ],
-    faqs: [
-      {
-        question: 'Which areas around Nairobi do you cover?',
-        answer:
-          'We work across Nairobi County as well as Kiambu, Machakos and Kajiado for building construction, cabro paving, drainage works, interior fit-outs and project management.',
-      },
-      {
-        question: 'Can I meet you in Nairobi to plan a project being built in Meru?',
-        answer:
-          'Yes. Many of our clients live or work in Nairobi while building homes, cottages or commercial premises in Meru County. We can review drawings and contracts in Nairobi and supervise the build from our Meru base.',
       },
     ],
   },
@@ -2474,7 +2436,7 @@ export const legalPagesSeed: LegalPageRecord[] = [
       {
         heading: '1. Who we are (Data Controller)',
         paragraphs: [
-          'This website (shenaworksltd.com) is operated by Shena Works Limited ("we", "us", "our"), a company registered in Kenya with offices in Meru and Nairobi, Kenya. For the purposes of Kenya\'s Data Protection Act, 2019, Shena Works Limited is the data controller of the personal data collected through this website.',
+          'This website (shenaworksltd.com) is operated by Shena Works Limited ("we", "us", "our"), a company registered in Kenya with its office and plant yard in Meru, Kenya. For the purposes of Kenya\'s Data Protection Act, 2019, Shena Works Limited is the data controller of the personal data collected through this website.',
         ],
         bullets: [
           'Email: shenaworksltd@gmail.com',
@@ -2568,10 +2530,17 @@ export const legalPagesSeed: LegalPageRecord[] = [
               '12 months',
             ],
             [
-              'cf_clearance / Turnstile tokens',
+              'sw_last_enquiry',
+              'shenaworksltd.com',
+              'Essential',
+              'Temporarily shows your enquiry reference number on the confirmation page after submitting a form (HttpOnly)',
+              '5 minutes',
+            ],
+            [
+              'cf_clearance, __cf_bm, __cfruid / Turnstile tokens',
               'Cloudflare',
               'Essential',
-              'Protects our enquiry forms against automated spam without tracking you across sites',
+              'Protects our site and enquiry forms against automated spam and abusive traffic without tracking you across sites',
               'Session / up to 30 minutes',
             ],
             [

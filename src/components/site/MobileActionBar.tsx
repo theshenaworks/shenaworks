@@ -18,9 +18,6 @@ function buildActionBarWhatsAppMessage(pathname: string | null): string {
   if (pathname.startsWith('/locations/meru')) {
     return "Hello Shena Works, I'm in Meru and would like to talk about a project."
   }
-  if (pathname.startsWith('/locations/nairobi')) {
-    return "Hello Shena Works, I'm in Nairobi and would like to talk about a project."
-  }
   return 'Hello Shena Works, I found you on your website and would like to talk about a project.'
 }
 
@@ -65,7 +62,7 @@ export function MobileActionBar({
           Email
         </a>
       ) : (
-        <Link className="pri" href="/contact?type=project">
+        <Link prefetch={false} className="pri" href="/contact?type=project">
           Request a quote
         </Link>
       )}

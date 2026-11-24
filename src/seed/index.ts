@@ -132,10 +132,10 @@ async function runSeed() {
         operator: 'Included — machine is hired only with a Shena-trained operator',
         fuel: 'Dry rate (client supplies diesel on site) or wet rate option stated on quote',
         transport:
-          'Low-loader mobilisation and demobilisation quoted from Meru or Nairobi yard to your site',
+          'Low-loader mobilisation and demobilisation quoted from our Meru yard to your site',
         minimumHire: '1 full day (8 machine working hours)',
         serviceArea:
-          'Meru, Isiolo, Laikipia, Tharaka-Nithi, Nyeri, Embu, Kirinyaga, Nairobi and nationwide for longer hires',
+          'Meru County, Tharaka-Nithi, Isiolo, Laikipia, Nyeri, Embu, Kirinyaga and across Kenya by arrangement for longer hires',
       },
     },
   })
@@ -357,7 +357,17 @@ async function runSeed() {
     }
   }
 
-  // 9. Locations (Meru published; Nairobi draft)
+  // 9. Locations (Meru only — remove legacy Nairobi record if present)
+  const legacyNairobi = await payload.find({
+    collection: 'locations',
+    where: { slug: { equals: 'nairobi' } },
+    draft: true,
+    limit: 5,
+  })
+  for (const stale of legacyNairobi.docs) {
+    await payload.delete({ collection: 'locations', id: stale.id })
+    console.log(`[seed] locations > nairobi... deleted (${stale.id})`)
+  }
   for (const loc of locationsSeed) {
     await upsertBySlug(payload, 'locations', loc.slug, {
       town: loc.town,

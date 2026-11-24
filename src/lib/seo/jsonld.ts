@@ -24,7 +24,10 @@ export function buildOrganizationJsonLd(settings?: SiteSettingsRecord) {
         email: email,
         areaServed: [
           { '@type': 'AdministrativeArea', name: 'Meru County' },
-          { '@type': 'AdministrativeArea', name: 'Nairobi County' },
+          { '@type': 'AdministrativeArea', name: 'Tharaka-Nithi County' },
+          { '@type': 'AdministrativeArea', name: 'Isiolo County' },
+          { '@type': 'AdministrativeArea', name: 'Laikipia County' },
+          { '@type': 'AdministrativeArea', name: 'Embu County' },
           { '@type': 'Country', name: 'Kenya' },
         ],
         address: {
@@ -89,7 +92,10 @@ export function buildServiceJsonLd(params: {
     provider: { '@id': ORG_ID },
     areaServed: [
       { '@type': 'AdministrativeArea', name: 'Meru County' },
-      { '@type': 'AdministrativeArea', name: 'Nairobi County' },
+      { '@type': 'AdministrativeArea', name: 'Tharaka-Nithi County' },
+      { '@type': 'AdministrativeArea', name: 'Isiolo County' },
+      { '@type': 'AdministrativeArea', name: 'Laikipia County' },
+      { '@type': 'AdministrativeArea', name: 'Embu County' },
       { '@type': 'Country', name: 'Kenya' },
     ],
   }

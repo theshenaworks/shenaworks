@@ -131,7 +131,7 @@ test.describe('Phase D: Payload Local API Integration & Conditional Rendering', 
     await expect(whySection).toBeVisible()
     await expect(whySection.locator('ol li')).toHaveCount(3)
 
-    // Section 10: Locations (only published locations render; Nairobi is draft until confirmed)
+    // Section 10: Locations (Meru headquarters only)
     const locSection = page.locator('section.loc')
     await expect(locSection).toBeVisible()
     await expect(locSection).toContainText('Meru')

@@ -329,7 +329,7 @@ export function HeaderClient({
                   <div className="pt">About</div>
                   <p>
                     Shena Works is a Meru-based roads and building contractor that owns its earthmoving
-                    plant and works across Meru, Nairobi and the rest of Kenya.
+                    plant and works across Meru County, the Mount Kenya region and Kenya by arrangement.
                   </p>
                   <Link className="btn sec" href="/about" onClick={closePanels}>
                     About Shena Works

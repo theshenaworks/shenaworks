@@ -9,7 +9,6 @@ export interface SiteChromeLiveProps {
   phoneE164?: string
   whatsappNumber?: string
   email?: string
-  hasNairobi?: boolean
   hasInsights?: boolean
   hasCredentials?: boolean
   linkedinUrl?: string | null
@@ -25,7 +24,6 @@ export function SiteFooter({ live }: { live?: SiteChromeLiveProps }) {
   const phoneE164 = (cfg?.phoneE164 || '+254718971896').replace(/[\s-]/g, '')
   const whatsappNumber = cfg?.whatsappNumber || '254718971896'
   const email = cfg?.email || 'shenaworksltd@gmail.com'
-  const showNairobi = cfg ? Boolean(cfg.hasNairobi) : true
   const showInsights = cfg ? Boolean(cfg.hasInsights) : true
   const showAllSocial = !cfg
   const hasSocial = showAllSocial || Boolean(cfg?.facebookUrl) || Boolean(cfg?.linkedinUrl)
@@ -34,7 +32,7 @@ export function SiteFooter({ live }: { live?: SiteChromeLiveProps }) {
     <footer>
       <div className="f-top">
         <div className="f-left">
-          <Link className="logo" href="/" aria-label="Shena Works home">
+          <Link className="logo" href="/" prefetch={false} aria-label="Shena Works home">
             <svg viewBox="0 0 1803 269" aria-hidden="true" focusable="false">
               <use href="#shena-logo"></use>
             </svg>
@@ -81,34 +79,34 @@ export function SiteFooter({ live }: { live?: SiteChromeLiveProps }) {
           <nav aria-label="Footer">
             <ul className="f-nav">
               <li>
-                <Link href="/services">
+                <Link href="/services" prefetch={false}>
                   Services
                 </Link>
               </li>
               <li>
-                <Link href="/projects">
+                <Link href="/projects" prefetch={false}>
                   Projects
                 </Link>
               </li>
               <li>
-                <Link href="/equipment">
+                <Link href="/equipment" prefetch={false}>
                   Equipment
                 </Link>
               </li>
               <li>
-                <Link href="/about">
+                <Link href="/about" prefetch={false}>
                   About
                 </Link>
               </li>
               {showInsights ? (
                 <li>
-                  <Link href="/insights">
+                  <Link href="/insights" prefetch={false}>
                     Insights
                   </Link>
                 </li>
               ) : null}
               <li>
-                <Link href="/contact">
+                <Link href="/contact" prefetch={false}>
                   Contact
                 </Link>
               </li>
@@ -117,7 +115,7 @@ export function SiteFooter({ live }: { live?: SiteChromeLiveProps }) {
         </div>
         {" "}
         <div className="f-right">
-          <Link className="f-cta" href="/contact?type=project">
+          <Link className="f-cta" href="/contact?type=project" prefetch={false}>
             {"Request a quote "}
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
               <path d="M4 12h16m-6-6 6 6-6 6"></path>
@@ -145,18 +143,10 @@ export function SiteFooter({ live }: { live?: SiteChromeLiveProps }) {
               </li>
               {" "}
               <li>
-                <Link href="/locations/meru">
+                <Link href="/locations/meru" prefetch={false}>
                   Meru office
                 </Link>
               </li>
-              {" "}
-              {showNairobi ? (
-                <li>
-                  <Link href="/locations/nairobi">
-                    Nairobi office
-                  </Link>
-                </li>
-              ) : null}
             </ul>
           </nav>
         </div>
@@ -166,12 +156,12 @@ export function SiteFooter({ live }: { live?: SiteChromeLiveProps }) {
         <nav aria-label="Legal">
           <ul>
             <li>
-              <Link href="/privacy">
+              <Link href="/privacy" prefetch={false}>
                 Privacy
               </Link>
             </li>
             <li>
-              <Link href="/cookies">
+              <Link href="/cookies" prefetch={false}>
                 Cookies
               </Link>
             </li>

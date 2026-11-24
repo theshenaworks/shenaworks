@@ -34,7 +34,7 @@ This register tracks the migration of all 19 reference HTML pages from `docs/ref
 | 10 | `/parity/equipment` | `/equipment` | `EquipmentView.tsx` | Payload categories/machines (empty-fleet fallback per D-08) + Turnstile + `<noscript>` | **DOM/Head PASS** (`38/38` suite) |
 | 11 | `/parity/excavators` | `/equipment/[category]` | `EquipmentCategoryView.tsx` | Payload category (**404 when 0 published machines** per D-08) + Turnstile + `<noscript>` | **DOM/Head PASS** (`38/38` suite) |
 | 12 | `/parity/machine` | `/equipment/[category]/[slug]` | `MachineDetailView.tsx` | Payload machine (**404 when draft** per D-08) + Turnstile + `<noscript>` | **DOM/Head PASS** (`38/38` suite) |
-| 13 | `/parity/location` | `/locations/[slug]` | `LocationView.tsx` | Payload `locations` (404 on draft, e.g. Nairobi) + `GeneralContractor` JSON-LD | **DOM/Head PASS** (`38/38` suite) |
+| 13 | `/parity/location` | `/locations/[slug]` | `LocationView.tsx` | Payload `locations` (Meru headquarters; `/locations/nairobi` 308 → `/locations/meru`) + `GeneralContractor` JSON-LD | **DOM/Head PASS** (`38/38` suite) |
 | 14 | `/parity/insights` | `/insights` | `InsightsView.tsx` | Payload `posts` (**404 when 0 published** per §8) | **DOM/Head PASS** (`38/38` suite) |
 | 15 | `/parity/article` | `/insights/[slug]` | `ArticleView.tsx` | Payload `posts` + `Article` JSON-LD | **DOM/Head PASS** (`38/38` suite) |
 | 16 | `/parity/privacy` | `/privacy` | `PrivacyView.tsx` | Payload `legal-pages` (`lastUpdated`) | **DOM/Head PASS** (`38/38` suite) |

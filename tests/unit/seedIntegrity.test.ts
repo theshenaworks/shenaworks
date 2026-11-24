@@ -34,12 +34,12 @@ describe('Seed Integrity & Fleet Verification (AUD-20, D-08)', () => {
     expect(boq?._status).toBe('draft')
   })
 
-  it('ensures public official (Kinoti) and Nairobi locations are draft', () => {
+  it('ensures public official (Kinoti) is draft and only Meru location is seeded', () => {
     const kinoti = testimonialsSeed.find((t) => t.isPublicOfficial)
     expect(kinoti?._status).toBe('draft')
 
-    const nairobi = locationsSeed.find((l) => l.slug === 'nairobi')
-    expect(nairobi?._status).toBe('draft')
+    expect(locationsSeed.map((l) => l.slug)).toEqual(['meru'])
+    expect(locationsSeed[0]?._status).toBe('published')
   })
 
   it('ensures credentials are draft and published posts pass the publishing gate with sections', () => {

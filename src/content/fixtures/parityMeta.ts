@@ -14,11 +14,11 @@ export interface ParityPageMeta {
 
 export const PARITY_META: Record<string, ParityPageMeta> = {
   "home": {
-    "title": "Road & Building Contractors in Meru and Nairobi | Shena Works",
-    "description": "Shena Works builds roads, cabro paving, drainage and buildings across Meru, Nairobi and Kenya, with its own excavators, graders and rollers. Request a quote.",
+    "title": "Road & Building Contractors in Meru, Kenya | Shena Works",
+    "description": "Shena Works builds roads, cabro paving, drainage and buildings across Meru County and the Mount Kenya region, with its own excavators, graders and rollers. Request a quote.",
     "canonical": "https://www.shenaworksltd.com/",
-    "ogTitle": "Road & Building Contractors in Meru and Nairobi | Shena Works",
-    "ogDescription": "Roads, cabro paving, drainage and buildings across Meru, Nairobi and Kenya, with our own plant.",
+    "ogTitle": "Road & Building Contractors in Meru, Kenya | Shena Works",
+    "ogDescription": "Roads, cabro paving, drainage and buildings across Meru County and the Mount Kenya region, with our own plant.",
     "ogType": "website",
     "robots": null,
     "jsonLd": [
@@ -35,8 +35,8 @@ export const PARITY_META: Record<string, ParityPageMeta> = {
             "telephone": "+254718971896",
             "email": "shenaworksltd@gmail.com",
             "areaServed": [
-              "Meru",
-              "Nairobi",
+              "Meru County",
+              "Mount Kenya",
               "Kenya"
             ]
           },
@@ -50,11 +50,11 @@ export const PARITY_META: Record<string, ParityPageMeta> = {
     ]
   },
   "contact": {
-    "title": "Contact Shena Works | Request a Quote in Meru and Nairobi",
-    "description": "Request a quote or get in touch with Shena Works for roads, buildings and equipment hire in Meru, Nairobi and across Kenya. Call +254 718 971 896.",
+    "title": "Contact Shena Works | Request a Quote in Meru, Kenya",
+    "description": "Request a quote or get in touch with Shena Works for roads, buildings and equipment hire in Meru County and the Mount Kenya region. Call +254 718 971 896.",
     "canonical": "https://www.shenaworksltd.com/contact",
-    "ogTitle": "Contact Shena Works | Request a Quote in Meru and Nairobi",
-    "ogDescription": "Request a quote or get in touch with Shena Works for roads, buildings and equipment hire in Meru, Nairobi and across Kenya. Call +254 718 971 896.",
+    "ogTitle": "Contact Shena Works | Request a Quote in Meru, Kenya",
+    "ogDescription": "Request a quote or get in touch with Shena Works for roads, buildings and equipment hire in Meru County and the Mount Kenya region. Call +254 718 971 896.",
     "ogType": "website",
     "robots": null,
     "jsonLd": [
@@ -81,7 +81,7 @@ export const PARITY_META: Record<string, ParityPageMeta> = {
   },
   "about": {
     "title": "About Shena Works | Meru Roads and Building Contractor",
-    "description": "Shena Works Limited is a Meru-based roads and building contractor with its own earthmoving plant, working across Meru, Nairobi and the rest of Kenya.",
+    "description": "Shena Works Limited is a Meru-based roads and building contractor with its own earthmoving plant, serving Meru County, the Mount Kenya region and Kenya by arrangement.",
     "canonical": "https://www.shenaworksltd.com/about",
     "ogTitle": "About Shena Works | Meru Roads and Building Contractor",
     "ogDescription": "Shena Works Limited is a Meru-based roads and building contractor with its own earthmoving plant.",
@@ -151,10 +151,10 @@ export const PARITY_META: Record<string, ParityPageMeta> = {
     ]
   },
   "services": {
-    "title": "Construction Services in Meru and Nairobi | Shena Works",
+    "title": "Construction Services in Meru, Kenya | Shena Works",
     "description": "Road construction, earthworks, cabro paving, building construction, interior design and project management from one Meru-based contractor.",
     "canonical": "https://www.shenaworksltd.com/services",
-    "ogTitle": "Construction Services in Meru and Nairobi | Shena Works",
+    "ogTitle": "Construction Services in Meru, Kenya | Shena Works",
     "ogDescription": "Road construction, earthworks, cabro paving, buildings, interiors and project management from one Meru-based contractor.",
     "ogType": "website",
     "robots": null,
@@ -172,8 +172,8 @@ export const PARITY_META: Record<string, ParityPageMeta> = {
             "telephone": "+254718971896",
             "email": "shenaworksltd@gmail.com",
             "areaServed": [
-              "Meru",
-              "Nairobi",
+              "Meru County",
+              "Mount Kenya",
               "Kenya"
             ]
           },
@@ -209,7 +209,7 @@ export const PARITY_META: Record<string, ParityPageMeta> = {
             },
             "areaServed": [
               "Meru County",
-              "Nairobi County",
+              "Mount Kenya",
               "Kenya"
             ]
           },
@@ -253,7 +253,7 @@ export const PARITY_META: Record<string, ParityPageMeta> = {
                 "name": "Can you work outside Meru County?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes. Our main yard is in Meru and we also operate from Nairobi, moving our plant by low-loader to projects across Kenya."
+                  "text": "Yes. Our yard and plant are based in Meru, and we mobilise our machines by low-loader across the Mount Kenya region and anywhere in Kenya by arrangement."
                 }
               }
             ]
@@ -756,7 +756,7 @@ export function toNextMetadata(meta: ParityPageMeta): Metadata {
   }
 
   const cleanTitle = (meta.ogTitle || meta.title).replace(/\s*\|\s*Shena Works.*$/i, '')
-  const ogImageUrl = `${SITE_URL.replace(/\/$/, '')}/api/og?title=${encodeURIComponent(cleanTitle)}&subtitle=${encodeURIComponent('Meru & Nairobi, Kenya')}`
+  const ogImageUrl = `${SITE_URL.replace(/\/$/, '')}/api/og?title=${encodeURIComponent(cleanTitle)}&subtitle=${encodeURIComponent('Meru, Kenya')}`
 
   if (meta.ogTitle || meta.ogDescription || meta.ogType) {
     out.openGraph = {

@@ -40,7 +40,6 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
         phoneE164: settings.contact.phoneE164,
         whatsappNumber: settings.contact.whatsappNumber,
         email: settings.contact.email,
-        hasNairobi: locations.some((l) => l.slug === 'nairobi'),
         hasInsights: posts.length > 0,
         hasCredentials: credentials.length > 0,
         linkedinUrl: settings.social.linkedinUrl,
@@ -51,9 +50,14 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
     }
   }
 
+  const routeClassInitScript = `(function(){try{var p=location.pathname||'/';var isProj=p==='/parity/project'||(p.indexOf('/projects/')===0&&p!=='/projects/');var isMach=p==='/parity/machine'||/^\\/equipment\\/[^/]+\\/[^/]+/.test(p);var hw=isProj||isMach||p.indexOf('/insights/')===0||['/contact','/cookies','/privacy','/thank-you','/about/leadership','/about/credentials-and-safety','/insights','/parity/contact','/parity/cookies','/parity/credentials','/parity/insights','/parity/article','/parity/leadership','/parity/privacy','/parity/thank-you','/parity/not-found'].indexOf(p)!==-1;var hwPad=isProj||isMach;var js=isProj||p==='/projects'||p==='/parity/projects';if(js)document.documentElement.classList.add('js');if(!hw&&!hwPad)return;function apply(){if(!document.body)return false;if(hw)document.body.classList.add('hw');if(hwPad)document.body.classList.add('hw-pad');return true;}if(!apply()){var mo=new MutationObserver(function(){if(apply())mo.disconnect();});mo.observe(document.documentElement,{childList:true});}}catch(e){}})();`
+
   return (
     <html lang="en-KE" suppressHydrationWarning>
-      <body>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: routeClassInitScript }} />
+      </head>
+      <body suppressHydrationWarning>
         <LogoSprite />
         <Scrim />
         <SiteHeader live={liveChrome} />

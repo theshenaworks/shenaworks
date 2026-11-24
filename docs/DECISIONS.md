@@ -110,7 +110,7 @@ The first audit report numbered most of these wrongly. Use this table.
 | I-02 | NCA certificates (category, class), practising licence, KRA Tax Compliance, insurance summary, safety policy PDF, AGPO certificate | Credentials page, `ProofBar` |
 | I-03 | EBK / BORAQS registration numbers of any engineers, architects, quantity surveyors | Architecture and BoQ service pages, professional titles |
 | I-04 | Confirmation of every service Shena delivers directly | Services index and navigation |
-| I-05 | Meru and Nairobi addresses, coordinates, office hours, confirmed WhatsApp number, domain email choice | Header, footer, contact, locations |
+| I-05 | Meru office address, coordinates, office hours, confirmed WhatsApp number, domain email choice (Meru-only pivot approved by owner) | Header, footer, contact, Meru location |
 | I-06 | Legal entity that owns and contracts machinery hire; indicative vs quote-only rates; fuel/operator/transport terms | Equipment pages, hire contract notice |
 | I-07 | Project list: Shena's role, delivering company, client type, year, location, key figures, completion evidence | Projects index and case studies |
 | I-08 | Original real project and equipment photographs | All visual blocks |

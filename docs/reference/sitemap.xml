@@ -3,7 +3,6 @@
      Deliberately NOT listed (SITE-PLAN.md 3.2 and 8):
        /about/credentials-and-safety          held back until at least one credential passes the gate (I-06)
        /insights and /insights/*              held back until at least one article is published (I-14)
-       /locations/nairobi                     draft until the office address and staffing are confirmed (I-05)
        /services/architecture-and-consultancy and /services/bills-of-quantities-and-estimating   gated (I-03)
        /thank-you, /admin, /api/*, /downloads/*   noindex or disallowed
      Add a lastmod from each record's updated date when generating. -->

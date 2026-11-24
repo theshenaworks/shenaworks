@@ -68,21 +68,16 @@ export function SiteHeader({
     <header id="hd" data-header="transparent">
       <div className="wrap">
         <nav className="top" aria-label="Secondary">
-          <Link href="/locations/meru">
+          <Link prefetch={false} href="/locations/meru">
             Meru, Kenya
           </Link>
-          {cfg?.hasNairobi ? (
-            <Link href="/locations/nairobi">
-              Nairobi
-            </Link>
-          ) : null}
           <a href={`tel:${phoneE164}`}>
             {`Call ${phoneDisplay}`}
           </a>
         </nav>
         {" "}
         <div className="bar">
-          <Link className="logo" href="/" aria-label="Shena Works home">
+          <Link prefetch={false} className="logo" href="/" aria-label="Shena Works home">
             <svg viewBox="0 0 1803 269" aria-hidden="true" focusable="false">
               <use href="#shena-logo"></use>
             </svg>
@@ -90,7 +85,7 @@ export function SiteHeader({
           {" "}
           <nav className="nav" aria-label="Primary">
             <div className="has">
-              <Link
+              <Link prefetch={false}
                 className="l"
                 href="/services"
                 aria-current={active === 'services' ? 'page' : undefined}
@@ -108,7 +103,7 @@ export function SiteHeader({
                   <p>
                     One contractor for the road in, the ground it sits on and the building at the end of it.
                   </p>
-                  <Link className="btn sec" href="/services">
+                  <Link prefetch={false} className="btn sec" href="/services">
                     All services
                   </Link>
                 </div>
@@ -119,12 +114,12 @@ export function SiteHeader({
                     </span>
                     <ul>
                       <li>
-                        <Link href="/services/road-construction-and-earthworks">
+                        <Link prefetch={false} href="/services/road-construction-and-earthworks">
                           Road construction and earthworks
                         </Link>
                       </li>
                       <li>
-                        <Link href="/services/road-construction-and-earthworks/cabro-paving">
+                        <Link prefetch={false} href="/services/road-construction-and-earthworks/cabro-paving">
                           Cabro paving
                         </Link>
                       </li>
@@ -136,12 +131,12 @@ export function SiteHeader({
                     </span>
                     <ul>
                       <li>
-                        <Link href="/services/general-construction">
+                        <Link prefetch={false} href="/services/general-construction">
                           General construction
                         </Link>
                       </li>
                       <li>
-                        <Link href="/services/interior-design">
+                        <Link prefetch={false} href="/services/interior-design">
                           Interior design
                         </Link>
                       </li>
@@ -153,7 +148,7 @@ export function SiteHeader({
                     </span>
                     <ul>
                       <li>
-                        <Link href="/services/project-management">
+                        <Link prefetch={false} href="/services/project-management">
                           Project management
                         </Link>
                       </li>
@@ -163,12 +158,12 @@ export function SiteHeader({
               </div>
             </div>
             {" "}
-            <Link className="l" href="/projects" aria-current={active === 'projects' ? 'page' : undefined}>
+            <Link prefetch={false} className="l" href="/projects" aria-current={active === 'projects' ? 'page' : undefined}>
               Projects
             </Link>
             {" "}
             <div className="has">
-              <Link
+              <Link prefetch={false}
                 className="l"
                 href="/equipment"
                 aria-current={active === 'equipment' ? 'page' : undefined}
@@ -186,39 +181,39 @@ export function SiteHeader({
                   <p>
                     Hire an excavator, grader, roller or bulldozer for your site. We quote for the machine, operator and transport, and confirm dates before we move.
                   </p>
-                  <Link className="btn sec" href="/equipment">
+                  <Link prefetch={false} className="btn sec" href="/equipment">
                     See the fleet
                   </Link>
                 </div>
                 <div className="pl">
                   <ul className="pg">
                     <li>
-                      <Link href="/equipment/excavators">
+                      <Link prefetch={false} href="/equipment/excavators">
                         Excavators
                       </Link>
                     </li>
                     <li>
-                      <Link href="/equipment/graders">
+                      <Link prefetch={false} href="/equipment/graders">
                         Motor graders
                       </Link>
                     </li>
                     <li>
-                      <Link href="/equipment/rollers">
+                      <Link prefetch={false} href="/equipment/rollers">
                         Rollers and compactors
                       </Link>
                     </li>
                     <li>
-                      <Link href="/equipment/bulldozers">
+                      <Link prefetch={false} href="/equipment/bulldozers">
                         Bulldozers
                       </Link>
                     </li>
                     <li>
-                      <Link href="/equipment">
+                      <Link prefetch={false} href="/equipment">
                         All equipment
                       </Link>
                     </li>
                     <li>
-                      <Link href="/equipment#how-hire-works">
+                      <Link prefetch={false} href="/equipment#how-hire-works">
                         How hire works
                       </Link>
                     </li>
@@ -228,7 +223,7 @@ export function SiteHeader({
             </div>
             {" "}
             <div className="has">
-              <Link
+              <Link prefetch={false}
                 className="l"
                 href="/about"
                 aria-current={active === 'about' ? 'page' : undefined}
@@ -244,27 +239,27 @@ export function SiteHeader({
                     About
                   </div>
                   <p>
-                    Shena Works is a Meru-based roads and building contractor that owns its earthmoving plant and works across Meru, Nairobi and the rest of Kenya.
+                    Shena Works is a Meru-based roads and building contractor that owns its earthmoving plant and works across Meru County, the Mount Kenya region and Kenya by arrangement.
                   </p>
-                  <Link className="btn sec" href="/about">
+                  <Link prefetch={false} className="btn sec" href="/about">
                     About Shena Works
                   </Link>
                 </div>
                 <div className="pl">
                   <ul className="pg">
                     <li>
-                      <Link href="/about">
+                      <Link prefetch={false} href="/about">
                         Company
                       </Link>
                     </li>
                     <li>
-                      <Link href="/about/leadership">
+                      <Link prefetch={false} href="/about/leadership">
                         Leadership
                       </Link>
                     </li>
                     {showCredentials ? (
                       <li>
-                        <Link href="/about/credentials-and-safety">
+                        <Link prefetch={false} href="/about/credentials-and-safety">
                           Credentials and safety
                         </Link>
                       </li>
@@ -276,7 +271,7 @@ export function SiteHeader({
             {" "}
             {showInsights ? (
             <div className="has">
-              <Link
+              <Link prefetch={false}
                 className="l"
                 href="/insights"
                 aria-current={active === 'insights' ? 'page' : undefined}
@@ -294,34 +289,34 @@ export function SiteHeader({
                   <p>
                     Practical articles on roads, paving, plant hire and building, written from jobs we’ve done.
                   </p>
-                  <Link className="btn sec" href="/insights">
+                  <Link prefetch={false} className="btn sec" href="/insights">
                     All Insights
                   </Link>
                 </div>
                 <div className="pl">
                   <ul className="pg">
                     <li>
-                      <Link href="/insights?category=roads-and-paving">
+                      <Link prefetch={false} href="/insights?category=roads-and-paving">
                         Roads and paving
                       </Link>
                     </li>
                     <li>
-                      <Link href="/insights?category=equipment">
+                      <Link prefetch={false} href="/insights?category=equipment">
                         Equipment
                       </Link>
                     </li>
                     <li>
-                      <Link href="/insights?category=building">
+                      <Link prefetch={false} href="/insights?category=building">
                         Building
                       </Link>
                     </li>
                     <li>
-                      <Link href="/insights?category=planning-and-costs">
+                      <Link prefetch={false} href="/insights?category=planning-and-costs">
                         Planning and costs
                       </Link>
                     </li>
                     <li>
-                      <Link href="/insights">
+                      <Link prefetch={false} href="/insights">
                         All articles
                       </Link>
                     </li>
@@ -331,12 +326,12 @@ export function SiteHeader({
             </div>
             ) : null}
             {" "}
-            <Link className="l" href="/contact" aria-current={active === 'contact' ? 'page' : undefined}>
+            <Link prefetch={false} className="l" href="/contact" aria-current={active === 'contact' ? 'page' : undefined}>
               Contact
             </Link>
           </nav>
           {" "}
-          <Link className="btn pri hq" href="/contact?type=project">
+          <Link prefetch={false} className="btn pri hq" href="/contact?type=project">
             Request a quote
           </Link>
           {" "}

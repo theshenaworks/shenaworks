@@ -109,7 +109,34 @@ export function CookiesView({ lastUpdated }: { lastUpdated?: string } = {}) {
                 <tr>
                   <td>
                     <code>
+                      sw_last_enquiry
+                    </code>
+                  </td>
+                  <td>
+                    shenaworksltd.com
+                  </td>
+                  <td>
+                    Essential
+                  </td>
+                  <td>
+                    Temporarily shows your enquiry reference number on the confirmation page after submitting a form (HttpOnly)
+                  </td>
+                  <td>
+                    5 minutes
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <code>
                       cf_clearance
+                    </code>
+                    {", "}
+                    <code>
+                      __cf_bm
+                    </code>
+                    {", "}
+                    <code>
+                      __cfruid
                     </code>
                     {" / Turnstile tokens"}
                   </td>
@@ -120,7 +147,7 @@ export function CookiesView({ lastUpdated }: { lastUpdated?: string } = {}) {
                     Essential
                   </td>
                   <td>
-                    Protects our enquiry forms against automated spam without tracking you across sites
+                    Protects our site and enquiry forms against automated spam and abusive traffic without tracking you across sites
                   </td>
                   <td>
                     Session / up to 30 minutes

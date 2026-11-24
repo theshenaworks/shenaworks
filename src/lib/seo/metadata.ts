@@ -13,7 +13,7 @@ export function buildPageMetadata({
   title,
   description,
   path,
-  ogSubtitle = 'Meru & Nairobi, Kenya',
+  ogSubtitle = 'Meru, Kenya',
   noIndex = false,
 }: PageMetaInput): Metadata {
   const canonicalUrl = `${SITE_URL}${path}`

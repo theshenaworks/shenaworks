@@ -30,7 +30,7 @@ export function PrivacyView({ lastUpdated }: { lastUpdated?: string } = {}) {
             <strong>
               Shena Works Limited
             </strong>
-            {" (“we”, “us”, “our”), a company registered in Kenya with offices in Meru and Nairobi, Kenya. For the purposes of Kenya’s "}
+            {" (“we”, “us”, “our”), a company registered in Kenya with its office and plant yard in Meru, Kenya. For the purposes of Kenya’s "}
             <strong>
               Data Protection Act, 2019
             </strong>

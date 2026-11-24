@@ -82,7 +82,7 @@ export function LeadershipView({
             </h2>
             {" "}
             <p className="lead">
-              {data?.summary || 'Newton leads Shena Works Limited’s road, building and equipment operations from Meru and Nairobi, combining public-sector road inspection experience with hands-on hospitality and commercial site management.'}
+              {data?.summary || 'Newton leads Shena Works Limited’s road, building and equipment operations from Meru, combining public-sector road inspection experience with hands-on hospitality and commercial site management.'}
             </p>
             {" "}
             <div className="btns">
@@ -106,7 +106,7 @@ export function LeadershipView({
             ) : (
               <>
             <p>
-              Newton M. Muthee is the Managing Director of Shena Works Limited, where he oversees road construction, earthworks, commercial and residential building works, and heavy plant operations across Meru, Nairobi and the wider region.
+              Newton M. Muthee is the Managing Director of Shena Works Limited, where he oversees road construction, earthworks, commercial and residential building works, and heavy plant operations across Meru County, the Mount Kenya region and Kenya by arrangement.
             </p>
             {" "}
             <p>
@@ -153,10 +153,10 @@ export function LeadershipView({
                   Managing Director
                 </h3>
                 <p className="org">
-                  Shena Works Limited (Meru and Nairobi)
+                  Shena Works Limited (Meru)
                 </p>
                 <p className="sm">
-                  Directs road and building construction projects, client relations, estimating, procurement and heavy equipment fleet operations across Meru and Nairobi.
+                  Directs road and building construction projects, client relations, estimating, procurement and heavy equipment fleet operations across Meru County and the Mount Kenya region.
                 </p>
               </div>
             </li>

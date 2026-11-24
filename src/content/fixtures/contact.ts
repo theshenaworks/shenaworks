@@ -1,12 +1,12 @@
 import type { ContactViewProps } from '@/components/pages/ContactView'
 
 export const CONTACT_FIXTURE_META = {
-  title: 'Contact Shena Works | Request a Quote in Meru and Nairobi',
+  title: 'Contact Shena Works | Request a Quote in Meru, Kenya',
   description:
-    'Request a quote or get in touch with Shena Works for roads, buildings and equipment hire in Meru, Nairobi and across Kenya. Call +254 718 971 896.',
-  ogTitle: 'Contact Shena Works | Request a Quote in Meru and Nairobi',
+    'Request a quote or get in touch with Shena Works for roads, buildings and equipment hire in Meru County and the Mount Kenya region. Call +254 718 971 896.',
+  ogTitle: 'Contact Shena Works | Request a Quote in Meru, Kenya',
   ogDescription:
-    'Request a quote or get in touch with Shena Works for roads, buildings and equipment hire in Meru, Nairobi and across Kenya. Call +254 718 971 896.',
+    'Request a quote or get in touch with Shena Works for roads, buildings and equipment hire in Meru County and the Mount Kenya region. Call +254 718 971 896.',
   ogType: 'website' as const,
   canonical: 'https://www.shenaworksltd.com/contact',
   jsonLd: {

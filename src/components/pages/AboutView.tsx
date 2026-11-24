@@ -68,7 +68,7 @@ export function AboutView({
             </h2>
             {" "}
             <p className="lead u-margin-top-24px_font-size-20px_line-height-30px">
-              Shena Works Limited is a roads and building contractor based in Meru, with an office in Nairobi. We build access and estate roads, lay cabro paving, cut drains and install culverts, and we put up homes, lounges, cottages and commercial premises.
+              Shena Works Limited is a roads and building contractor based in Meru, Kenya. We build access and estate roads, lay cabro paving, cut drains and install culverts, and we put up homes, lounges, cottages and commercial premises.
             </p>
             {" "}
             <p>
@@ -76,7 +76,7 @@ export function AboutView({
             </p>
             {" "}
             <p>
-              We work for private developers, hospitality owners and public bodies, mostly in Meru County and Nairobi, and travel for the right job anywhere in Kenya.
+              We work for private developers, hospitality owners and public bodies across Meru County and the Mount Kenya region, and travel for the right job anywhere in Kenya by arrangement.
             </p>
           </div>
           {" "}
@@ -265,7 +265,7 @@ export function AboutView({
       <section className="loc" data-surface="subtle" aria-labelledby="loc-h">
         <div className="wrap">
           <h2 className="h2" id="loc-h">
-            Our offices
+            Our office
           </h2>
           {" "}
           <div className="cols u-margin-top-32px">
@@ -285,29 +285,6 @@ export function AboutView({
               <div className="links">
                 <Link className="arrow" href="/locations/meru">
                   {"Meru contractors "}
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <path d="M4 12h16m-6-6 6 6-6 6"></path>
-                  </svg>
-                </Link>
-              </div>
-            </div>
-            {" "}
-            <div>
-              <p className="over">
-                Branch office
-              </p>
-              {" "}
-              <h3 className="h3">
-                Nairobi
-              </h3>
-              {" "}
-              <p className="sm">
-                We handle building, paving and interior fit-outs across Nairobi, Kiambu, Machakos and Kajiado, and meet clients who are building in Meru.
-              </p>
-              {" "}
-              <div className="links">
-                <Link className="arrow" href="/locations/nairobi">
-                  {"Nairobi contractors "}
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <path d="M4 12h16m-6-6 6 6-6 6"></path>
                   </svg>

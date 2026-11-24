@@ -12,7 +12,7 @@ export async function GET(req: NextRequest) {
   const title =
     searchParams.get('title') ||
     'Roads, Earthworks & Buildings, Built With Our Own Machines'
-  const subtitle = searchParams.get('subtitle') || 'Meru & Nairobi, Kenya'
+  const subtitle = searchParams.get('subtitle') || 'Meru, Kenya'
 
   return new ImageResponse(
     (

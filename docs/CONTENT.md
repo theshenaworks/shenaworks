@@ -11,7 +11,7 @@ Every CMS record, global setting, seed entry, legal notice and verification gate
 6. Team seed record: Newton M. Muthee (reconciled biography and timeline)
 7. Credentials and certificates seed records
 8. Testimonials seed records and public-official rules
-9. Locations seed records (Meru and Nairobi)
+9. Location seed record (Meru headquarters)
 10. Insights taxonomy and 8 first-quarter article seeds
 11. Legal pages: full Privacy Notice and Cookie Notice (Kenya Data Protection Act, 2019)
 
@@ -73,7 +73,7 @@ All four items start with `verified: false` so `ProofBar` remains hidden until c
 | 1 | `NCA [CONFIRM: e.g. 6]` | `Roads & building works registration` | NCA certificate PDF uploaded in Credentials |
 | 2 | `[CONFIRM: YYYY]` | `Year incorporated in Kenya` | Certificate of Incorporation on file |
 | 3 | `[CONFIRM: N]` | `Verified projects completed` | Count of project records with completion evidence |
-| 4 | `Meru & Nairobi` | `Operating bases across Kenya` | Both office addresses confirmed (`Meru County` alone if Nairobi is unstaffed) |
+| 4 | `Meru, Kenya` | `Headquarters and plant yard` | Meru office address confirmed (`I-05`) |
 
 ---
 
@@ -87,7 +87,7 @@ Every `[CONFIRM: ...]` tag in `SITE-PLAN.md` and this file traces to one of thes
 | `I-02` | NCA certificate(s) with category & class, valid practising licence, KRA Tax Compliance, insurance summary, safety policy PDF, AGPO certificate (if any) | Phase 0 | Credentials page, `ProofBar` |
 | `I-03` | EBK / BORAQS registration numbers of any engineers, architects or quantity surveyors (staff or named partner firms) | Phase 0 | Architecture & BoQ service pages, professional titles |
 | `I-04` | Confirmation of every service Shena delivers directly | Phase 0 | Services index & navigation |
-| `I-05` | Meru and Nairobi exact street/building addresses, Google Maps coordinates/links, office hours, confirmed WhatsApp number, domain email choice (Google Workspace vs Zoho Mail) | Phase 0 | Header, Footer, Contact, Locations, GBP |
+| `I-05` | Meru exact street/building address, Google Maps coordinates/link, office hours, confirmed WhatsApp number, domain email choice (Google Workspace vs Zoho Mail) | Phase 0 | Header, Footer, Contact, Location, GBP |
 | `I-06` | Legal entity that owns and contracts machinery hire + whether rates are indicative or quote-only + fuel/operator/transport terms | Phase 0 | Equipment pages & hire contract notice |
 | `I-07` | Project list with Shena's role, delivering company, client type, year, location, key figures, completion evidence / client sign-off | Phase 1 | Projects index & case studies |
 | `I-08` | Original real project and equipment photographs (landscape & square crops, before/during/after for road works) | Phase 1 | All visual blocks |
@@ -111,7 +111,7 @@ Every `[CONFIRM: ...]` tag in `SITE-PLAN.md` and this file traces to one of thes
 
 ### 2.3 Local visibility & Google Business Profile checklist
 
-- Verify a **Google Business Profile** for **Meru** (and **Nairobi** once the office is staffed), with primary category `General contractor`, secondary categories matching confirmed services (`Road construction company`, `Excavating contractor`, `Construction equipment supplier`, `Interior construction contractor`), real project photos and a WhatsApp review-request link.
+- Verify a **Google Business Profile** for **Meru**, with primary category `General contractor`, secondary categories matching confirmed services (`Road construction company`, `Excavating contractor`, `Construction equipment supplier`, `Interior construction contractor`), real project photos and a WhatsApp review-request link.
 - Keep **Name, Address and Phone (NAP)** character-for-character identical on the website, Google Business Profile, LinkedIn, Facebook and Kenyan business directories.
 
 ---
@@ -129,10 +129,10 @@ Every `[CONFIRM: ...]` tag in `SITE-PLAN.md` and this file traces to one of thes
 - **SEO `<title>`:** `Road Construction & Earthworks in Meru & Kenya | Shena Works`
 - **SEO description:** `Access roads, grading, murram gravelling, cabro paving, culverts, storm drains and tarmac works in Meru and across Kenya, built with our own plant.`
 - **`heroHeadline`:** `Road construction, grading, drainage and paving`
-- **`heroLead`:** `We clear, grade, drain and surface access roads, estate roads, commercial compounds and feeder roads in Meru County, Nairobi and across Kenya, using our own earthmoving and compaction plant.`
+- **`heroLead`:** `We clear, grade, drain and surface access roads, estate roads, commercial compounds and feeder roads in Meru County, the Mount Kenya region and across Kenya by arrangement, using our own earthmoving and compaction plant.`
 - **`summary` (card, ≤ 160 chars):** `Grading, murram gravelling, cabro block paving, concrete drains, culverts and tarmac surfacing for access roads and commercial compounds.`
 - **`keyFacts`:**
-  1. `Where we work` — `Meru County, Nairobi and nationwide across Kenya`
+  1. `Where we work` — `Meru County, Mount Kenya region and across Kenya by arrangement`
   2. `Typical projects` — `Estate & rural access roads, commercial compounds, petrol stations, parking yards and county road rehabilitation`
   3. `Surfaces` — `Compacted murram/gravel, heavy-duty cabro blocks, surface dressing and hot-mix asphalt (tarmac)`
   4. `Plant used` — `Excavators, motor graders, vibratory rollers and bulldozers from our own fleet`
@@ -163,7 +163,7 @@ Every `[CONFIRM: ...]` tag in `SITE-PLAN.md` and this file traces to one of thes
   4. **How do you price a road or paving job?**
      After visiting the site or reviewing your drawings/BoQ, we measure the area in square metres (`m²`) for paving and earthworks, and linear metres (`m`) for kerbs and drains, then quote per item including plant, materials and labour.
   5. **Can you work outside Meru County?**
-     Yes. Our main yard is in Meru and we also operate from Nairobi, moving our plant by low-loader to projects across Kenya.
+     Yes. Our yard and plant are based in Meru, and we mobilise our machines by low-loader across the Mount Kenya region and anywhere in Kenya by arrangement.
 - **`formHeading`:** `Get a quote for road works or earthworks`
 - **`formIntro`:** `Tell us the location, approximate length or area, and whether you need grading, drainage, cabro or tarmac.`
 
@@ -178,10 +178,10 @@ Every `[CONFIRM: ...]` tag in `SITE-PLAN.md` and this file traces to one of thes
 - **Status at launch:** `published`
 - **Primary search keyword:** `cabro paving Meru`
 - **Form preset:** `type = project`, `ctaLabel = "Request a cabro quote"`
-- **SEO `<title>`:** `Cabro Paving Contractors in Meru & Nairobi | Shena Works`
-- **SEO description:** `Heavy-duty 60mm and 80mm cabro paving in Meru and Nairobi, from subgrade compaction and kerbs to storm drainage. See our work and request a site measure.`
+- **SEO `<title>`:** `Cabro Paving Contractors in Meru, Kenya | Shena Works`
+- **SEO description:** `Heavy-duty 60mm and 80mm cabro paving in Meru County and the Mount Kenya region, from subgrade compaction and kerbs to storm drainage. Request a site measure.`
 - **`heroHeadline`:** `Cabro paving for compounds, lounges, driveways and yards`
-- **`heroLead`:** `Cabro only stays level when the ground underneath it is properly excavated, drained and compacted. We prepare the sub-base with our own rollers and lay 60 mm and 80 mm interlocking blocks across Meru and Nairobi.`
+- **`heroLead`:** `Cabro only stays level when the ground underneath it is properly excavated, drained and compacted. We prepare the sub-base with our own rollers and lay 60 mm and 80 mm interlocking blocks across Meru County and the Mount Kenya region.`
 - **`summary`:** `60 mm and 80 mm interlocking cabro paving with machine-compacted sub-base, concrete kerbs and storm drainage for commercial and residential compounds.`
 - **`keyFacts`:**
   1. `Block thicknesses` — `60 mm (cars & light areas) and 80 mm heavy-duty (trucks, yards & petrol stations)`
@@ -226,10 +226,10 @@ Every `[CONFIRM: ...]` tag in `SITE-PLAN.md` and this file traces to one of thes
 - **Status at launch:** `published`
 - **Primary search keyword:** `building contractors Meru`
 - **Form preset:** `type = project`, `ctaLabel = "Request a building quote"`
-- **SEO `<title>`:** `Building Contractors in Meru & Nairobi | Shena Works`
-- **SEO description:** `Commercial, hospitality and residential building contractors in Meru and Nairobi. Lounges, cottages, villas, apartments and commercial premises.`
+- **SEO `<title>`:** `Building Contractors in Meru, Kenya | Shena Works`
+- **SEO description:** `Commercial, hospitality and residential building contractors in Meru County and the Mount Kenya region. Lounges, cottages, villas, apartments and commercial premises.`
 - **`heroHeadline`:** `Commercial, hospitality and residential building construction`
-- **`heroLead`:** `We build lounges, cottages, villas, commercial buildings and family homes in Meru and Nairobi — handling the groundworks, structural frame, masonry, roofing, services and finishes under one contract.`
+- **`heroLead`:** `We build lounges, cottages, villas, commercial buildings and family homes in Meru County and the Mount Kenya region — handling the groundworks, structural frame, masonry, roofing, services and finishes under one contract.`
 - **`summary`:** `Turnkey building construction for hospitality venues, commercial premises, cottages, villas and residential homes, from foundations to handover.`
 - **`keyFacts`:**
   1. `Sectors` — `Hospitality (lounges, cottages, restaurants), commercial buildings and residential homes`
@@ -276,9 +276,9 @@ Every `[CONFIRM: ...]` tag in `SITE-PLAN.md` and this file traces to one of thes
 - **Primary search keyword:** `interior design Meru`
 - **Form preset:** `type = consultation`, `ctaLabel = "Request a consultation"`
 - **SEO `<title>`:** `Interior Design & Commercial Fit-Out in Meru | Shena Works`
-- **SEO description:** `Interior design and turnkey fit-outs for lounges, restaurants, hotels, offices and homes in Meru and Nairobi. Space planning, lighting, joinery and finishes.`
+- **SEO description:** `Interior design and turnkey fit-outs for lounges, restaurants, hotels, offices and homes in Meru County and the Mount Kenya region. Space planning, lighting, joinery and finishes.`
 - **`heroHeadline`:** `Interior design and fit-out for hospitality, commercial and residential spaces`
-- **`heroLead`:** `We plan layouts, choose durable materials, design lighting and build custom joinery and finishes for lounges, restaurants, cottages, offices and homes in Meru and Nairobi.`
+- **`heroLead`:** `We plan layouts, choose durable materials, design lighting and build custom joinery and finishes for lounges, restaurants, cottages, offices and homes in Meru County and the Mount Kenya region.`
 - **`summary`:** `Space planning, lighting, custom joinery, flooring and full interior fit-outs for hospitality venues, commercial spaces and homes.`
 - **`keyFacts`:**
   1. `Spaces` — `Hospitality lounges, restaurants, cottages, offices, retail units and family homes`
@@ -323,8 +323,8 @@ Every `[CONFIRM: ...]` tag in `SITE-PLAN.md` and this file traces to one of thes
 - **Status at launch:** `published`
 - **Primary search keyword:** `construction project management Kenya`
 - **Form preset:** `type = consultation`, `ctaLabel = "Request a consultation"`
-- **SEO `<title>`:** `Construction Project Management in Meru & Nairobi | Shena Works`
-- **SEO description:** `On-site construction project management in Meru and Nairobi: scheduling, contractor coordination, quality inspections, cost control and handover.`
+- **SEO `<title>`:** `Construction Project Management in Meru, Kenya | Shena Works`
+- **SEO description:** `On-site construction project management in Meru County and the Mount Kenya region: scheduling, contractor coordination, quality inspections, cost control and handover.`
 - **`heroHeadline`:** `Construction project management and site supervision`
 - **`heroLead`:** `For developers and property owners who want experienced eyes on site every day — managing the programme, checking materials and workmanship, controlling variations and reporting clearly.`
 - **`summary`:** `End-to-end site supervision, scheduling, subcontractor coordination, quality inspections and cost tracking for private and commercial builds.`
@@ -372,7 +372,7 @@ Every `[CONFIRM: ...]` tag in `SITE-PLAN.md` and this file traces to one of thes
 - **Primary search keyword:** `architectural design Meru`
 - **Form preset:** `type = consultation`, `ctaLabel = "Request a consultation"`
 - **SEO `<title>`:** `Architectural Design & Building Consultancy in Meru | Shena Works`
-- **SEO description:** `Architectural planning, 2D working drawings, 3D visualisations, site feasibility and county approval coordination in Meru and Nairobi.`
+- **SEO description:** `Architectural planning, 2D working drawings, 3D visualisations, site feasibility and county approval coordination in Meru County and the Mount Kenya region.`
 - **`heroHeadline`:** `Architectural planning, working drawings and site feasibility`
 - **`heroLead`:** `Practical architectural design and working drawings coordinated with structural engineering and real construction costs from the start.` `[CONFIRM: delivered in-house by registered architect or with named partner practice]`
 - **`summary`:** `Site feasibility, concept design, 2D construction drawings, 3D visualisations and county approval coordination.`
@@ -418,7 +418,7 @@ Every `[CONFIRM: ...]` tag in `SITE-PLAN.md` and this file traces to one of thes
 - **Primary search keyword:** `bill of quantities Kenya`
 - **Form preset:** `type = consultation`, `ctaLabel = "Request an estimate"`
 - **SEO `<title>`:** `Bills of Quantities & Construction Estimating | Shena Works`
-- **SEO description:** `Itemised Bills of Quantities (BoQ), quantity takeoffs, construction cost estimates, tender preparation and interim valuations in Meru and Nairobi.`
+- **SEO description:** `Itemised Bills of Quantities (BoQ), quantity takeoffs, construction cost estimates, tender preparation and interim valuations in Meru County and the Mount Kenya region.`
 - **`heroHeadline`:** `Bills of quantities, quantity takeoffs and construction cost estimates`
 - **`heroLead`:** `Know what your road or building will cost before work starts on site — itemised quantities of materials, plant and labour that let you budget accurately and compare quotes fairly.`
 - **`summary`:** `Quantity takeoffs, itemised Bills of Quantities (BoQ), cost estimates, tender pricing and interim payment valuations.`
@@ -439,7 +439,7 @@ Every `[CONFIRM: ...]` tag in `SITE-PLAN.md` and this file traces to one of thes
 - **`process`:**
   1. **Drawings check** — You send us your architectural and structural drawings (PDF or CAD) and tell us the site location and finish level you want.
   2. **Quantity takeoff** — We measure every trade item systematically from the drawings.
-  3. **Pricing and review** — We apply current Meru/Nairobi material, plant and labour rates (or issue an unpriced BoQ for tendering) and walk you through the summary.
+  3. **Pricing and review** — We apply current Meru and Mount Kenya material, plant and labour rates (or issue an unpriced BoQ for tendering) and walk you through the summary.
   4. **Cost control on site** — During construction, the same BoQ is used to track progress, value milestones and control variations.
 - **`faqs`:**
   1. **Why do I need a Bill of Quantities if I already have architectural drawings?**
@@ -449,7 +449,7 @@ Every `[CONFIRM: ...]` tag in `SITE-PLAN.md` and this file traces to one of thes
   3. **Can you price a BoQ that my own Quantity Surveyor has already prepared?**
      Yes — send the unpriced BoQ and drawings through our quote form and we will submit a priced tender for the construction works.
   4. **Are your estimates based on current local rates?**
-     Yes. Because we actively buy materials and run plant on road and building sites in Meru and Nairobi, our estimates reflect current quarry, steel, cement, bitumen, fuel and labour prices on the ground.
+     Yes. Because we actively buy materials and run plant on road and building sites in Meru County and the Mount Kenya region, our estimates reflect current quarry, steel, cement, bitumen, fuel and labour prices on the ground.
 - **`formHeading`:** `Request a Bill of Quantities or cost estimate`
 - **`formIntro`:** `Attach your drawings (PDF) and tell us where the project is located.`
 
@@ -697,9 +697,9 @@ Each machine record carries:
 - `hireTerms`:
   - `operator`: `"Included — machine is hired only with a Shena-trained operator"` `[CONFIRM]`
   - `fuel`: `"[CONFIRM: Dry rate (client supplies diesel on site) or wet rate option]"`
-  - `transport`: `"Low-loader mobilisation and demobilisation quoted from Meru or Nairobi yard to your site"`
+  - `transport`: `"Low-loader mobilisation and demobilisation quoted from our Meru yard to your site"`
   - `minimumHire`: `"[CONFIRM: e.g. 1 day (8 working hours)]"`
-  - `serviceArea`: `"Meru, Isiolo, Laikipia, Tharaka-Nithi, Nyeri, Embu, Kirinyaga, Nairobi and nationwide for longer hires"`
+  - `serviceArea`: `"Meru County, Tharaka-Nithi, Isiolo, Laikipia, Nyeri, Embu, Kirinyaga and across Kenya by arrangement for longer hires"`
 
 ---
 
@@ -724,9 +724,9 @@ Each machine record carries:
 - **Name:** `Newton M. Muthee`
 - **Role:** `Managing Director`
 - **Summary (`lead` on `/about/leadership`):**
-  `Newton leads Shena Works Limited's road, building and equipment operations from Meru and Nairobi, combining public-sector road inspection experience with hands-on hospitality and commercial site management.`
+  `Newton leads Shena Works Limited's road, building and equipment operations from Meru, combining public-sector road inspection experience with hands-on hospitality and commercial site management.`
 - **Reconciled biography (`bio` Prose, 210 words):**
-  Newton M. Muthee is the Managing Director of Shena Works Limited, where he oversees road construction, earthworks, commercial and residential building works, and heavy plant operations across Meru, Nairobi and the wider region.
+  Newton M. Muthee is the Managing Director of Shena Works Limited, where he oversees road construction, earthworks, commercial and residential building works, and heavy plant operations across Meru County, the Mount Kenya region and Kenya by arrangement.
 
   Before leading Shena Works, Newton worked on both sides of the construction table — as a site manager delivering commercial and hospitality builds and as a public-sector roads inspector checking contractor compliance. From February 2020 to February 2021 he served as Site Project Manager for Dukes Limited in Meru County, supervising the workforce, materials, subcontractors and quality control on hospitality developments including Dukes Cottages, Restaurant & Garden. From February 2021 to January 2022 he worked as a Roads Inspector with the Kenya Urban Roads Authority (KURA), inspecting urban road construction, drainage structures, grading and asphalt works against KURA engineering and safety standards.
 
@@ -734,8 +734,8 @@ Each machine record carries:
 
   On every Shena Works project, Newton remains closely involved from initial site inspection and estimating through to final compaction, snagging and handover.
 - **Experience timeline (`experience[]`, newest first):**
-  1. **`September 2024 – Present`** · **Managing Director** · **Shena Works Limited** (Meru & Nairobi)
-     Directs road and building construction projects, client relations, estimating, procurement and heavy equipment fleet operations across Meru and Nairobi.
+  1. **`September 2024 – Present`** · **Managing Director** · **Shena Works Limited** (Meru)
+     Directs road and building construction projects, client relations, estimating, procurement and heavy equipment fleet operations across Meru County and the Mount Kenya region.
   2. **`February 2021 – January 2022`** · **Roads Inspector** · **Kenya Urban Roads Authority (KURA)** (Kenya)
      Inspected road construction, grading, drainage structures, culvert installations and asphalt works for compliance with KURA specifications, road-reserve bylaws and site safety rules.
   3. **`February 2020 – February 2021`** · **Site Project Manager** · **Dukes Limited** (Meru County)
@@ -822,29 +822,6 @@ Both records start with `_status: "draft"` until `permissionFile` and `date` are
 
 ---
 
-### 9.2 Location 2 — Nairobi (Branch Office)
-
-- **Slug:** `nairobi`
-- **Town:** `Nairobi`
-- **County:** `Nairobi County`
-- **Status at launch:** `draft` (**Gate `I-05`:** publish once the physical Nairobi office address and staffing are confirmed.)
-- **Primary search keyword:** `contractors Nairobi`
-- **SEO `<title>`:** `Building & Road Contractors in Nairobi | Shena Works`
-- **SEO description:** `Shena Works Limited's Nairobi office: commercial and residential building construction, cabro paving, interior fit-outs, civil works and plant hire.`
-- **`heroHeadline`:** `Building, paving and civil contractors in Nairobi`
-- **`heroLead`:** `From our Nairobi office we handle residential and commercial building construction, cabro compounds, interior fit-outs, road works and project management across Nairobi, Kiambu, Machakos and Kajiado.`
-- **`address`:** `[CONFIRM: Building, street, area, Nairobi, Kenya]`
-- **`phone`:** `+254 718 971 896`
-- **`email`:** `shenaworksltd@gmail.com`
-- **`hours`:** `[CONFIRM: e.g. Monday – Friday 8:00 am – 5:00 pm]`
-- **`intro`:**
-  Our Nairobi office serves commercial clients, property developers and homeowners across Nairobi and the surrounding metropolitan counties, as well as Nairobi-based clients who are developing land or hospitality projects in Meru and Mount Kenya.
-- **`faqs`:**
-  1. **Which areas around Nairobi do you cover?**
-     We work across Nairobi County as well as Kiambu, Machakos and Kajiado for building construction, cabro paving, drainage works, interior fit-outs and project management.
-  2. **Can I meet you in Nairobi to plan a project being built in Meru?**
-     Yes. Many of our clients live or work in Nairobi while building homes, cottages or commercial premises in Meru County. We can review drawings and contracts in Nairobi and supervise the build from our Meru base.
-
 ---
 
 ## 10. Insights taxonomy and 8 first-quarter article seeds
@@ -883,7 +860,7 @@ Each article is seeded in `draft` with its structure, target search phrase, rela
 - **Body (Prose):**
 
   ## 1. Who we are (Data Controller)
-  This website (`shenaworksltd.com`) is operated by **Shena Works Limited** ("we", "us", "our"), a company registered in Kenya (`Registration No. [CONFIRM: I-01]`) with offices in Meru and Nairobi, Kenya. For the purposes of Kenya's **Data Protection Act, 2019**, Shena Works Limited is the data controller of the personal data collected through this website.
+  This website (`shenaworksltd.com`) is operated by **Shena Works Limited** ("we", "us", "our"), a company registered in Kenya (`Registration No. [CONFIRM: I-01]`) with its office and plant yard in Meru, Kenya. For the purposes of Kenya's **Data Protection Act, 2019**, Shena Works Limited is the data controller of the personal data collected through this website.
 
   - **Email:** shenaworksltd@gmail.com
   - **Telephone:** +254 718 971 896
@@ -952,7 +929,8 @@ Each article is seeded in `draft` with its structure, target search phrase, rela
   | Cookie name | Provider | Category | Purpose | Expiry |
   |---|---|---|---|---|
   | `sw_consent` | `shenaworksltd.com` | Essential | Remembers whether you chose "Accept analytics" or "Essential only" | 12 months |
-  | `cf_clearance` / Turnstile tokens | Cloudflare | Essential | Protects our enquiry forms against automated spam without tracking you across sites | Session / up to 30 minutes |
+  | `sw_last_enquiry` | `shenaworksltd.com` | Essential | Temporarily shows your enquiry reference number on the confirmation page after submitting a form (`HttpOnly`) | 5 minutes |
+  | `cf_clearance`, `__cf_bm`, `__cfruid` / Turnstile tokens | Cloudflare | Essential | Protects our site and enquiry forms against automated spam and abusive traffic without tracking you across sites | Session / up to 30 minutes |
   | `payload-token` | `shenaworksltd.com` | Essential (staff only) | Keeps Shena Works staff signed in to the CMS admin panel; never set for normal visitors | Session / 7 days |
   | `_ga`, `_ga_*` | Google Analytics 4 | Analytics (consent required) | Counts visits and helps us see which pages and forms are useful; IP addresses are anonymised | Up to 13 months |
 

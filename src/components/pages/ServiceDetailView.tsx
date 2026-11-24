@@ -85,7 +85,7 @@ export const SERVICE_FIXTURE_PROPS: ServiceDetailViewProps = {
   group: 'Roads and earthworks',
   heroHeadline: 'Road construction, grading, drainage and paving',
   heroLead:
-    'We clear, grade, drain and surface access roads, estate roads, commercial compounds and feeder roads in Meru County, Nairobi and across Kenya, using our own earthmoving and compaction plant.',
+    'We clear, grade, drain and surface access roads, estate roads, commercial compounds and feeder roads in Meru County, the Mount Kenya region and across Kenya by arrangement, using our own earthmoving and compaction plant.',
   heroImage: {
     src: '/parity/img/12267902.jpg',
     alt: 'A grader levelling a murram road',
@@ -96,7 +96,7 @@ export const SERVICE_FIXTURE_PROPS: ServiceDetailViewProps = {
   keyFacts: [
     {
       term: 'Where we work',
-      value: 'Meru County, Nairobi and nationwide across Kenya',
+      value: 'Meru County, Mount Kenya region and across Kenya by arrangement',
     },
     {
       term: 'Typical projects',
@@ -268,7 +268,7 @@ export const SERVICE_FIXTURE_PROPS: ServiceDetailViewProps = {
     {
       question: 'Can you work outside Meru County?',
       answer:
-        'Yes. Our main yard is in Meru and we also operate from Nairobi, moving our plant by low-loader to projects across Kenya.',
+        'Yes. Our yard and plant are based in Meru, and we mobilise our machines by low-loader across the Mount Kenya region and anywhere in Kenya by arrangement.',
     },
   ],
   formOverline: 'Request a road quote',

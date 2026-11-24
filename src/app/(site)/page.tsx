@@ -218,7 +218,7 @@ export default async function HomePage() {
         url: 'https://www.shenaworksltd.com/',
         telephone: phoneE164,
         email: settings.contact.email,
-        areaServed: ['Meru', 'Nairobi', 'Kenya'],
+        areaServed: ['Meru County', 'Mount Kenya', 'Kenya'],
       },
       {
         '@type': 'WebSite',

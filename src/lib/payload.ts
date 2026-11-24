@@ -150,12 +150,12 @@ export const getHomePage: () => Promise<HomePageRecord> = cacheWrapper(
     const payload = await getPayloadClient()
     const doc = await payload.findGlobal({ slug: 'home-page' })
     return {
-      heroOverline: doc.heroOverline || 'Roads and building contractors · Meru and Nairobi',
+      heroOverline: doc.heroOverline || 'Roads and building contractors · Meru, Kenya',
       heroHeadline:
         doc.heroHeadline || 'Roads, earthworks and buildings, built with our own machines',
       heroLead:
         doc.heroLead ||
-        'We grade, drain and pave roads, and we build homes, lounges and commercial premises across Meru, Nairobi and the rest of Kenya, from site clearing to handover.',
+        'We grade, drain and pave roads, and we build homes, lounges and commercial premises across Meru County, the Mount Kenya region and Kenya by arrangement, from site clearing to handover.',
       heroImage: resolveMedia(
         doc.heroImage,
         MEDIA_PATHS.heroRoads,

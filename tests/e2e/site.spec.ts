@@ -30,7 +30,6 @@ const GATED_ROUTES = [
   '/services/bills-of-quantities-and-estimating',
   '/equipment/excavators',
   '/equipment/excavators/crawler-excavator',
-  '/locations/nairobi',
   '/about/credentials-and-safety',
 ]
 
@@ -56,6 +55,12 @@ test.describe('Publishing gate & content integrity', () => {
       expect(response?.status()).toBe(404)
     })
   }
+
+  test('Legacy /locations/nairobi permanently redirects to /locations/meru', async ({ page }) => {
+    const response = await page.goto('/locations/nairobi')
+    expect(response?.status()).toBe(200)
+    expect(page.url()).toContain('/locations/meru')
+  })
 })
 
 test.describe('WCAG 2.2 AA Accessibility (axe-core)', () => {

@@ -1,12 +1,12 @@
 import type { HomeViewProps } from '@/components/pages/HomeView'
 
 export const HOME_FIXTURE_META = {
-  title: 'Road & Building Contractors in Meru and Nairobi | Shena Works',
+  title: 'Road & Building Contractors in Meru, Kenya | Shena Works',
   description:
-    'Shena Works builds roads, cabro paving, drainage and buildings across Meru, Nairobi and Kenya, with its own excavators, graders and rollers. Request a quote.',
-  ogTitle: 'Road & Building Contractors in Meru and Nairobi | Shena Works',
+    'Shena Works builds roads, cabro paving, drainage and buildings across Meru County and the Mount Kenya region, with its own excavators, graders and rollers. Request a quote.',
+  ogTitle: 'Road & Building Contractors in Meru, Kenya | Shena Works',
   ogDescription:
-    'Roads, cabro paving, drainage and buildings across Meru, Nairobi and Kenya, with our own plant.',
+    'Roads, cabro paving, drainage and buildings across Meru County and the Mount Kenya region, with our own plant.',
   ogType: 'website' as const,
   canonical: 'https://www.shenaworksltd.com/',
   jsonLd: {
@@ -18,7 +18,7 @@ export const HOME_FIXTURE_META = {
         url: 'https://www.shenaworksltd.com/',
         telephone: '+254718971896',
         email: 'shenaworksltd@gmail.com',
-        areaServed: ['Meru', 'Nairobi', 'Kenya'],
+        areaServed: ['Meru County', 'Mount Kenya', 'Kenya'],
       },
       {
         '@type': 'WebSite',
@@ -33,7 +33,7 @@ export const HOME_FIXTURE_PROPS: HomeViewProps = {
   hero: {
     imageSrc: '/parity/img/37333412.jpg',
     imageAlt: 'Road construction crew and equipment working on a road',
-    srPrefix: 'Road and building contractors in Meru and Nairobi: ',
+    srPrefix: 'Road and building contractors in Meru, Kenya: ',
     headlineLead: 'Roads, earthworks and buildings, ',
     headlineStrong: 'built with our own machines.',
     primaryCtaLabel: 'Request a quote',
@@ -305,13 +305,6 @@ export const HOME_FIXTURE_PROPS: HomeViewProps = {
         body: 'Our yard, team and heavy plant are based here, so we can visit your plot quickly and keep mobilisation costs down across Meru County and Mount Kenya East.',
         linkLabel: 'Meru contractors',
         href: '/locations/meru',
-      },
-      {
-        overline: 'Branch office',
-        title: 'Nairobi',
-        body: 'We handle building, paving and interior fit-outs across Nairobi, Kiambu, Machakos and Kajiado, and meet clients who are building in Meru.',
-        linkLabel: 'Nairobi contractors',
-        href: '/locations/nairobi',
       },
     ],
   },

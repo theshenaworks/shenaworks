@@ -83,9 +83,6 @@ export async function Footer() {
               </li>{' '}
               <li>
                 <Link href="/locations/meru">Meru office</Link>
-              </li>{' '}
-              <li>
-                <Link href="/locations/nairobi">Nairobi office</Link>
               </li>
             </ul>
           </nav>

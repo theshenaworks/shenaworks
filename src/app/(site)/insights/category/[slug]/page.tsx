@@ -19,7 +19,7 @@ export async function generateMetadata({
   if (!activeCat) return {}
   return buildPageMetadata({
     title: `${activeCat.name} Articles & Site Guides | Shena Works`,
-    description: `Practical notes from site covering ${activeCat.name.toLowerCase()} across Meru, Nairobi and Kenya.`,
+    description: `Practical notes from site covering ${activeCat.name.toLowerCase()} across Meru County and the Mount Kenya region.`,
     path: `/insights/category/${activeCat.slug}`,
   })
 }
@@ -59,7 +59,7 @@ export default async function InsightsCategoryPage({
     '@graph': [
       buildBlogJsonLd({
         name: `${activeCat.name} | Insights | Shena Works Limited`,
-        description: `Practical notes from site covering ${activeCat.name.toLowerCase()} across Meru, Nairobi and Kenya.`,
+        description: `Practical notes from site covering ${activeCat.name.toLowerCase()} across Meru County and the Mount Kenya region.`,
         path,
       }),
       buildBreadcrumbJsonLd(breadcrumbs, path),

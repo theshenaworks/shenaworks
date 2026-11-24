@@ -340,7 +340,7 @@ export function ContactView(props: ContactViewProps) {
             <input type="checkbox" id="consent" name="consent" />
             <label htmlFor="consent">
               {"I agree that Shena Works may use these details to respond to my enquiry, as described in the "}
-              <Link href="/privacy">
+              <Link href="/privacy" prefetch={false}>
                 privacy notice
               </Link>
               . *

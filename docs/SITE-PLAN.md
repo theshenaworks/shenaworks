@@ -43,7 +43,7 @@ The complete page-by-page plan for shenaworksltd.com: sitemap, navigation, secti
 ## 2. Positioning, voice and the publishing gate
 
 **Positioning line (used in meta descriptions, About intro, company profile):**
-"Shena Works is a Meru-based roads and building contractor that owns its earthmoving plant and works across Meru, Nairobi and the rest of Kenya." `[CONFIRM: Newton approves positioning]`
+"Shena Works is a Meru-based roads and building contractor that owns its earthmoving plant and works across Meru County, the Mount Kenya region and Kenya by arrangement." `[CONFIRM: Newton approves positioning]`
 
 **Audiences, priority order:** (1) private developers and hospitality owners; (2) county governments and road agencies; (3) equipment-hire customers; (4) subcontractors, suppliers, job seekers (later phase).
 
@@ -90,7 +90,6 @@ flowchart TD
   H --> I[Insights /insights] --> I1["Article /insights/slug"]
   I --> I2["Category /insights/category/slug"]
   H --> L1[Locations: Meru]
-  H --> L2[Locations: Nairobi]
   H --> C[Contact and quote /contact] --> T[Thank you /thank-you]
   H --> LG[Privacy, Cookies]
 ```
@@ -120,7 +119,7 @@ flowchart TD
 | 19 | `/insights/category/[slug]` | Insights index (filtered) 6.12 | record | Contact | yes | categories with ≥ 1 post |
 | 20 | `/insights/[slug]` | Article 6.13 | record | Varies | yes | per record |
 | 21 | `/locations/meru` | Location 6.14 | record | Call or WhatsApp | yes | yes |
-| 22 | `/locations/nairobi` | Location 6.14 | record | Call or WhatsApp | yes | only if the Nairobi office is staffed `[CONFIRM]` |
+| 22 | `/locations/nairobi` | 308 Redirect → `/locations/meru` | static redirect | — | no | Legacy URL permanently redirected to Meru headquarters |
 | 23 | `/contact` | Contact and quote 6.15 | 9 | Submit enquiry | yes | yes |
 | 24 | `/thank-you` | Thank you 6.16 | 9 | Back to site | **noindex** | yes |
 | 25 | `/privacy` | Legal 6.17 | 9 | none | yes | yes |
@@ -153,7 +152,7 @@ Component: `DESIGN.md` 5.4 Header, 5.5 Dropdown and mega panel. Height 128 px = 
 
 ```
 ┌───────────────────────────────────────────────────────────────────────────────────────────┐
-│ secondary row 40px, body-xs                 Meru · Nairobi   Call +254 718 971 896   Company profile ↓ │
+│ secondary row 40px, body-xs                 Meru, Kenya      Call +254 718 971 896   Company profile ↓ │
 ├───────────────────────────────────────────────────────────────────────────────────────────┤
 │ [SHENA WORKS LOGO]      SERVICES ▾  PROJECTS  EQUIPMENT ▾  ABOUT ▾  INSIGHTS  CONTACT   [WA] [REQUEST A QUOTE] │
 └───────────────────────────────────────────────────────────────────────────────────────────┘
@@ -162,7 +161,7 @@ Component: `DESIGN.md` 5.4 Header, 5.5 Dropdown and mega panel. Height 128 px = 
 | Element | Spec |
 |---|---|
 | Logo | Left, in a box 40 px tall (48 px from `xl`), width auto from the logo's aspect ratio, max width 167 px. Links to `/`, `aria-label="Shena Works home"`. White version on transparent header; full-color version on white header. Supply both as SVG (`CONTENT.md` 2, input I-12). |
-| Secondary row, right-aligned, 24 px gaps | 1. "Meru · Nairobi" plain text `body-xs` (links to `/locations/meru` and `/locations/nairobi` individually if the Nairobi page is live). 2. "Call +254 718 971 896" → `tel:` link, fires `call_click` (location `header`). 3. "Company profile" + 16 px download icon → `/downloads/company-profile`, fires `file_download`. Hidden if no file. |
+| Secondary row, right-aligned, 24 px gaps | 1. "Meru, Kenya" plain text `body-xs` (links to `/locations/meru`). 2. "Call +254 718 971 896" → `tel:` link, fires `call_click` (location `header`). 3. "Company profile" + 16 px download icon → `/downloads/company-profile`, fires `file_download`. Hidden if no file. |
 | Primary nav (`label`, 32 px gaps) | Services (dropdown), Projects, Equipment (dropdown), About (dropdown), Insights (hidden if Insights is held back), Contact. Items with dropdowns are a link + chevron toggle pair (`DESIGN.md` 6.4) so "Services", "Equipment" and "About" still navigate to their index pages. |
 | WhatsApp icon button | Icon button 40 × 40 (dense), WhatsApp glyph 24 px, `aria-label="Chat on WhatsApp"`, opens `https://wa.me/254718971896?text={page message}` (4.6) in a new tab, fires `whatsapp_click` (location `header`). Brand glyphs (WhatsApp, LinkedIn, Facebook) are the single allowed exception to the stroke-only icon rule: monochrome, `currentColor`, filled. |
 | Quote button | Button `primary`, label "Request a quote", → `/contact?type=project`. On `/contact` it becomes Button `light` with `aria-current="page"`. |
@@ -265,7 +264,7 @@ Component `DESIGN.md` 5.24. Surface `dark` (`ink-900`). 16-column grid at lg.
 │ Cabro paving      Leadership          Motor graders      WhatsApp us           │
 │ General constr.   Credentials & safety Rollers           shenaworksltd@gmail.com│
 │ Interior design   Projects            Bulldozers         Meru office: {address}│
-│ Project mgmt      Insights            How hire works     Nairobi office: {addr}│
+│ Project mgmt      Insights            How hire works                           │
 │                   Company profile ↓                      Mon–Sat {hours}       │
 │                                                                               │
 │ [in] [f]                       NCA {category} · Reg. No. {number}              │
@@ -344,7 +343,7 @@ Component `DESIGN.md` 5.19. `photo` surface, min-height 560 / 720 at lg, header 
 │ (transparent header over top gradient)                        │
 │                                                                │
 │                                                                │
-│  overline ROADS AND BUILDING CONTRACTORS · MERU AND NAIROBI    │
+│  overline ROADS AND BUILDING CONTRACTORS · MERU, KENYA         │
 │  DISPLAY HEADLINE, UP TO 3 LINES                               │ col 2-9
 │  lead, max 2 lines                                             │
 │  [ REQUEST A QUOTE ]  [ HIRE EQUIPMENT ]                       │
@@ -389,7 +388,7 @@ Verified facts only. `dark` surface, Standard padding.
 ┌──────────────────────────────────────────────────────────────┐
 │  NCA 4            2019            12             2            │ value: h2 style, accent-on-dark
 │  Roads & building  In business     Completed      Offices: Meru│ label: body-sm white
-│  registration      since           projects       and Nairobi  │
+│  registration      since           projects       Meru County  │
 └──────────────────────────────────────────────────────────────┘
 ```
 
@@ -540,7 +539,7 @@ Each page lists: purpose, route, data, wireframes, then every section in order w
 │ HEADER (transparent)                                                         │
 │ ┌─────────────────────────────────────────────────────────────────────────┐ │
 │ │ 1 HOME HERO  photo: grader / crew on a murram road                       │ │
-│ │   ROADS AND BUILDING CONTRACTORS · MERU AND NAIROBI                      │ │
+│ │   ROADS AND BUILDING CONTRACTORS · MERU, KENYA                           │ │
 │ │   ROADS, EARTHWORKS AND                                                  │ │
 │ │   BUILDINGS, BUILT WITH                                                  │ │
 │ │   OUR OWN MACHINES                                                       │ │
@@ -559,7 +558,7 @@ Each page lists: purpose, route, data, wireframes, then every section in order w
 │ 7 WHY SHENA  [photo col 1-9] [dark panel: 01 / 02 / 03 + MEET NEWTON]        │
 │ 8 TESTIMONIAL  “ quote ”  name, title, organisation                          │
 │ 9 INSIGHTS  [card][card][card]                                               │
-│ 10 LOCATIONS (subtle)  [Meru] [Nairobi]                                      │
+│ 10 LOCATIONS (subtle)  [Meru]                                                │
 │ 11 CTA BAND  [photo LET'S TALK ABOUT YOUR SITE] [card CALL OR WHATSAPP]      │
 │ FOOTER                                                                       │
 └─────────────────────────────────────────────────────────────────────────────┘
@@ -604,9 +603,9 @@ Each page lists: purpose, route, data, wireframes, then every section in order w
 
 | Field | Copy |
 |---|---|
-| Overline | "Roads and building contractors · Meru and Nairobi" |
+| Overline | "Roads and building contractors · Meru, Kenya" |
 | Headline (`display`, `<h1>`) | "Roads, earthworks and buildings, built with our own machines" |
-| Lead | "We grade, drain and pave roads, and we build homes, lounges and commercial premises across Meru, Nairobi and the rest of Kenya, from site clearing to handover." |
+| Lead | "We grade, drain and pave roads, and we build homes, lounges and commercial premises across Meru County, the Mount Kenya region and Kenya by arrangement, from site clearing to handover." |
 | Button 1 `primary` | "Request a quote" → `/contact?type=project` (`cta_click` hero_quote) |
 | Button 2 `outline` on dark | "Hire equipment" → `/equipment` (`cta_click` hero_hire) |
 | Image | `home-page.heroImage`. Brief: a Shena grader or roller working a murram or cabro surface with crew visible, landscape, real photo. Caption example: "Grading an access road, Meru County" `[CONFIRM: real caption]` |
@@ -627,7 +626,7 @@ Each page lists: purpose, route, data, wireframes, then every section in order w
 | "NCA {category}" | "{works type} registration" | NCA certificate |
 | "{year}" | "In business since" | Certificate of incorporation |
 | "{n}" | "Completed projects" | Project list with completion evidence (count only projects that pass the gate) |
-| "2" | "Offices: Meru and Nairobi" | Addresses confirmed and Nairobi staffed |
+| "Meru" | "Headquarters & plant yard" | Meru address confirmed (`I-05`) |
 
 **4 · Services** (`SectionIntro` + `ServiceGrid`), section `id="services"`
 
@@ -716,7 +715,7 @@ Mobile: hero → sub-nav scroller → intro → splits stacked (image then panel
 | # | Block | Copy |
 |---|---|---|
 | 1 | `PageHero` | Overline "About" · `h1` "A Meru contractor for roads and buildings" · image: crew on site (alt from media) |
-| 2 | Intro (`h2` + body, col 2-9) + `SubNavPanel` | `h2` "Who we are". Body ¶1: "Shena Works Limited is a roads and building contractor based in Meru, with an office in Nairobi. We build access and estate roads, lay cabro paving, cut drains and install culverts, and we put up homes, lounges, cottages and commercial premises." ¶2: "We own and operate our earthmoving plant (excavators, graders, rollers and bulldozers), so the machines a job needs are ours to schedule. We also hire them out, with operators, to other contractors, farmers and developers." ¶3: "We work for private developers, hospitality owners and public bodies, mostly in Meru County and Nairobi, and travel for the right job anywhere in Kenya." `[CONFIRM: client mix and office status]` |
+| 2 | Intro (`h2` + body, col 2-9) + `SubNavPanel` | `h2` "Who we are". Body ¶1: "Shena Works Limited is a roads and building contractor based in Meru, Kenya. We build access and estate roads, lay cabro paving, cut drains and install culverts, and we put up homes, lounges, cottages and commercial premises." ¶2: "We own and operate our earthmoving plant (excavators, graders, rollers and bulldozers), so the machines a job needs are ours to schedule. We also hire them out, with operators, to other contractors, farmers and developers." ¶3: "We work for private developers, hospitality owners and public bodies across Meru County and the Mount Kenya region, and travel for the right job anywhere in Kenya by arrangement." `[CONFIRM: client mix and office status]` |
 | 3 | `FeatureSplit` image-left, `subtle` panel | Overline "Roads and earthworks" · `h3` "From bush to finished surface" · body "Site clearing, cut and fill, grading and compaction, drainage and culverts, then a murram, gravel, cabro or tarmac surface with kerbs and markings." · Button `secondary` "Road construction and earthworks" → service |
 | 4 | `FeatureSplit` image-right, `subtle` panel | Overline "Buildings and interiors" · `h3` "Built to the drawings, finished inside" · body "Foundations, structure, roofing and finishes for homes, lounges, cottages and commercial buildings, with interior fit-outs where the client wants one team to the end." · Button `secondary` "General construction" → service |
 | 5 | `FeatureSplit` image-left, `dark` panel | Overline "Our fleet" · `h3` "Machines we own and run" · body "{machineCount} machines across {categoryCount} categories, maintained by us and operated by our own trained operators." (render the numbers from published machines; if 0 machines are published, use: "Excavators, graders, rollers and bulldozers, maintained by us and operated by our own trained operators.") · Button `outline` on dark "See the fleet" → `/equipment` |
@@ -879,7 +878,7 @@ Mobile: hero (buttons stacked) → facts 1-up → intro → scope 1-col → proc
 | # | Block | Data / copy |
 |---|---|---|
 | 1 | `PageHero` | Breadcrumb · overline `{service.group}` · `h1` `{service.heroHeadline}` · `lead` `{service.heroLead}` · Buttons: `primary` `{service.ctaLabel}` → `#enquiry` (in-page) · `outline` on dark "WhatsApp us" → service message (4.6) |
-| 2 | `KeyFacts` | `{service.keyFacts[]}` (term, value). Always include "Where we work" — "Meru, Nairobi and across Kenya" unless the record overrides. |
+| 2 | `KeyFacts` | `{service.keyFacts[]}` (term, value). Always include "Where we work" — "Meru County, Mount Kenya region and across Kenya by arrangement" unless the record overrides. |
 | 3 | `Prose` | `{service.intro}` (80–150 words) |
 | 4 | `ScopeList` | `h2` "What we do" · `{service.scope[]}` (title + one sentence). Only items Shena delivers. |
 | 5 | Sub-services (parent pages only) | `h2` "Specialist work" · cards for child services (Card, 4:3) |
@@ -893,7 +892,7 @@ Mobile: hero (buttons stacked) → facts 1-up → intro → scope 1-col → proc
 
 No `CtaBand` on service pages (the form is the closing action).
 
-**JSON-LD:** `Service` (name, serviceType, provider → Organization `@id`, areaServed: Meru County, Nairobi County, Kenya), `FAQPage`, BreadcrumbList.
+**JSON-LD:** `Service` (name, serviceType, provider → Organization `@id`, areaServed: Meru County, Tharaka-Nithi, Isiolo, Laikipia, Embu, Kenya), `FAQPage`, BreadcrumbList.
 
 ---
 
@@ -924,7 +923,7 @@ No `CtaBand` on service pages (the form is the closing action).
 |---|---|
 | `PageHero` | Overline "Projects" · `h1` "Work we can show you" · `lead` "Every project here says what we built, where, and what our role was. Where another company delivered the work, we say so." |
 | Heading row | `h2` "All projects" |
-| Filter bar (lg: inline, col 2-14, 24 px gaps) | Three native Selects (`DESIGN.md` 5.9), labels visible: "Service" (options: "All services" + published services), "Location" (options: "All locations" + distinct `project.location.county` values, e.g. "Meru County", "Nairobi"), "Year" (options: "Any year" + distinct years, newest first). Then `link` button "Clear filters" (shown only when a filter is set). Form is a GET form to `/projects`; without JS it submits with a visible "Apply" Button `secondary`; with JS, changes apply on `change` and update the URL with `history.replaceState`. |
+| Filter bar (lg: inline, col 2-14, 24 px gaps) | Three native Selects (`DESIGN.md` 5.9), labels visible: "Service" (options: "All services" + published services), "Location" (options: "All locations" + distinct `project.location.county` values, e.g. "Meru County", "Tharaka-Nithi"), "Year" (options: "Any year" + distinct years, newest first). Then `link` button "Clear filters" (shown only when a filter is set). Form is a GET form to `/projects`; without JS it submits with a visible "Apply" Button `secondary`; with JS, changes apply on `change` and update the URL with `history.replaceState`. |
 | Filter bar (below lg) | Button `subtle` "Filters" with a count badge text "Filters (2)" opens a Dialog sheet (`DESIGN.md` 5.12) containing the three selects, "Apply" (`primary`) and "Clear" (`link`). |
 | Result count | `body-xs` `ink-600`, live region polite: "Showing {shown} of {total} projects" |
 | Grid | `ProjectGrid` `index`, 9 per page, newest year first, `featured` projects first within the unfiltered view |
@@ -1120,7 +1119,7 @@ Targets searches such as "excavator hire Meru" and "grader hire Kenya" (spec 10)
 
 ### 6.14 Location page `/locations/[slug]`
 
-**Purpose:** rank for local searches ("contractors Nairobi", "road construction Meru") and give directions. **Primary action:** Call or WhatsApp. **Data:** location record (`CONTENT.md` 9), services, projects filtered by county, machines.
+**Purpose:** rank for local searches ("contractors Meru", "road construction Meru", "cabro paving Meru") and give directions. **Primary action:** Call or WhatsApp. **Data:** location record (`CONTENT.md` 9), services, projects filtered by county, machines.
 
 ```
 ┌──────────────────────────────────────────────────────────────────────┐
@@ -1176,7 +1175,7 @@ Targets searches such as "excavator hire Meru" and "grader hire Kenya" (spec 10)
 │ Email (optional)                           │ ──────────────            │
 │ Service ▾        Location*                 │ h4 OFFICES                │
 │ Budget band ▾    Timeline ▾                │ Meru · address · map link │
-│ Message*                                   │ Nairobi · address · link  │
+│ Message*                                   │ Mount Kenya · by arrange. │
 │ Attach drawings or photos (optional)       │                           │
 │ [x] consent line                           │                           │
 │ [Turnstile]                                │                           │
@@ -1328,7 +1327,7 @@ Shena Works Limited
 | Credentials page + nav links to it | ≥ 1 published credential | 404; links hidden |
 | Insights nav item, Insights index | ≥ 1 published post | 404; nav item hidden |
 | `InsightsRow` (Home) | ≥ 3 published posts | hidden |
-| Nairobi location page and "Nairobi" mentions in header/footer | Nairobi location published | hidden; header secondary row reads "Meru, Kenya" |
+| Legacy `/locations/nairobi` URL | Always | 308 permanent redirect to `/locations/meru`; site is Meru-headquartered only |
 | `ProofBar` | ≥ 2 verified proof items | hidden |
 | `WhyShena` point | point marked verified | point hidden; block hidden if 0 |
 | `TestimonialBlock` | ≥ 1 testimonial with permission file, matching context | hidden |
@@ -1350,11 +1349,11 @@ Titles ≤ 60 characters, descriptions 140–160. Pattern for records: `{title} 
 
 | Page | `<title>` | Meta description |
 |---|---|---|
-| Home | "Road & Building Contractors in Meru and Nairobi \| Shena Works" | "Shena Works builds roads, cabro paving, drainage and buildings across Meru, Nairobi and Kenya, with its own excavators, graders and rollers. Request a quote." |
-| About | "About Shena Works \| Meru Roads and Building Contractor" | "Shena Works Limited is a Meru-based roads and building contractor with its own earthmoving plant, working across Meru, Nairobi and the rest of Kenya." |
+| Home | "Road & Building Contractors in Meru, Kenya \| Shena Works" | "Shena Works builds roads, cabro paving, drainage and buildings across Meru County and the Mount Kenya region, with its own excavators, graders and rollers. Request a quote." |
+| About | "About Shena Works \| Meru Roads and Building Contractor" | "Shena Works Limited is a Meru-based roads and building contractor with its own earthmoving plant, serving Meru County, the Mount Kenya region and Kenya by arrangement." |
 | Leadership | "Newton Muthee, Managing Director \| Shena Works" | "Newton Muthee leads Shena Works Limited, with experience in county road works, urban roads inspection and hospitality site management in Meru." |
 | Credentials | "Credentials and Safety \| Shena Works Limited" | "Registrations, certificates, insurance and site safety for Shena Works Limited. Procurement teams can request certified copies for tenders." |
-| Services | "Construction Services in Meru and Nairobi \| Shena Works" | "Road construction, earthworks, cabro paving, building construction, interior design and project management from one Meru-based contractor." |
+| Services | "Construction Services in Meru, Kenya \| Shena Works" | "Road construction, earthworks, cabro paving, building construction, interior design and project management from one Meru-based contractor." |
 | Service pages | from record (`CONTENT.md` 3) | from record |
 | Projects | "Projects: Roads, Paving and Buildings \| Shena Works" | "Lounges, cottages, villas, cabro-paved compounds and roads built in Meru County and beyond, with Shena Works' role stated on every project." |
 | Case study | "{title}, {town} \| Shena Works Projects" | `{project.metaDescription}` |
@@ -1364,7 +1363,6 @@ Titles ≤ 60 characters, descriptions 140–160. Pattern for records: `{title} 
 | Insights | "Insights: Roads, Paving and Plant Hire \| Shena Works" | "Practical articles on road construction, cabro paving, plant hire and building in Kenya, written from Shena Works' own projects." |
 | Article | "{title} \| Shena Works" | `{post.excerpt}` |
 | Meru | "Road and Building Contractors in Meru \| Shena Works" | from record |
-| Nairobi | "Building and Road Contractors in Nairobi \| Shena Works" | from record |
 | Contact | "Contact Shena Works \| Request a Quote" | "Request a quote for roads, paving, building or equipment hire. Call or WhatsApp +254 718 971 896, or send us the details online." |
 | Privacy | "Privacy Notice \| Shena Works" | "How Shena Works Limited collects, uses and protects personal data under Kenya's Data Protection Act, 2019." |
 | Cookies | "Cookie Notice \| Shena Works" | "The cookies shenaworksltd.com uses and how to change your choice." |

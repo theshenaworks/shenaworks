@@ -55,6 +55,7 @@ const nextConfig: NextConfig = {
     { source: '/machinery-hire', destination: '/equipment', permanent: true },
     { source: '/plant-hire', destination: '/equipment', permanent: true },
     { source: '/blog', destination: '/insights', permanent: true },
+    { source: '/locations/nairobi', destination: '/locations/meru', permanent: true },
   ],
 }
 

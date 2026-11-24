@@ -42,7 +42,7 @@ export function HomeHero({ hero, ..._props }: HomeHeroProps = {}) {
       </div>
       <div className="wrap">
         <h1 className="d">
-          <span className="sr">Road and building contractors in Meru and Nairobi: </span>
+          <span className="sr">Road and building contractors in Meru, Kenya: </span>
           Roads, earthworks and buildings, <strong>built with our own machines.</strong>
         </h1>
         <div className="btns">
