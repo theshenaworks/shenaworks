@@ -101,7 +101,7 @@ test.describe('Progressive enhancement (JavaScript disabled)', () => {
 
     const contactRes = await page.goto('/contact?type=hire')
     expect(contactRes?.status()).toBe(200)
-    await expect(page.locator('form[action="/api/enquiries"]')).toBeVisible()
+    await expect(page.locator('form[action="/api/enquiry"]')).toBeVisible()
   })
 })
 
@@ -111,7 +111,7 @@ test.describe('Insights index, filtering, and article detail', () => {
   }) => {
     await page.setViewportSize({ width: 1440, height: 900 })
     await page.goto('/')
-    await expect(page.locator('header .nav a[href="/insights"]')).toBeVisible()
+    await expect(page.locator('header .nav a.l[href="/insights"]')).toBeVisible()
     await expect(page.locator('footer .f-nav a[href="/insights"]')).toBeVisible()
   })
 
@@ -136,7 +136,7 @@ test.describe('Insights index, filtering, and article detail', () => {
     // Filter by search input
     await page.fill('#q', 'grader')
     await expect(page.locator('#cnt')).toContainText('Showing 1 of 8 articles')
-    await expect(page.locator('#pg .pc h2')).toContainText('motor grader')
+    await expect(page.locator('#pg .pc:not([hidden]) h3')).toContainText('motor grader')
 
     // Empty state + reset
     await page.fill('#q', 'nonexistent-keyword-xyz')

@@ -47,7 +47,6 @@ const nextConfig: NextConfig = {
     },
   ],
   redirects: async () => [
-    { source: '/api/enquiry', destination: '/api/enquiries', permanent: false },
     { source: '/about-us', destination: '/about', permanent: true },
     { source: '/our-services', destination: '/services', permanent: true },
     { source: '/portfolio', destination: '/projects', permanent: true },

@@ -1,0 +1,21 @@
+{
+  "scripts": {
+    "parity:prepare": "node scripts/parity/prepare-reference.mjs",
+    "parity:prepare:real": "node scripts/parity/prepare-reference.mjs --download",
+    "parity:prepare:fonts": "node scripts/parity/prepare-reference.mjs --local-fonts",
+    "parity:convert": "node scripts/parity/verify-conversion.mjs",
+    "parity": "playwright test -c playwright.parity.config.ts",
+    "parity:live": "cross-env TARGET_BASE=http://localhost:3000 PARITY_PAGES=\"[{\\\"name\\\":\\\"home\\\",\\\"ref\\\":\\\"/index.html\\\",\\\"target\\\":\\\"/\\\",\\\"kind\\\":\\\"home\\\"},{\\\"name\\\":\\\"contact\\\",\\\"ref\\\":\\\"/contact.html\\\",\\\"target\\\":\\\"/contact\\\",\\\"kind\\\":\\\"contact\\\"}]\" playwright test -c playwright.parity.config.ts",
+    "parity:report": "playwright show-report parity-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/pngjs": "^6.0.5",
+    "cross-env": "^7.0.3",
+    "parse5": "^7.1.2",
+    "pixelmatch": "^5.3.0",
+    "pngjs": "^7.0.0",
+    "sharp": "*",
+    "tsx": "^4.19.0"
+  }
+}

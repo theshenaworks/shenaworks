@@ -313,7 +313,10 @@ export async function POST(req: NextRequest) {
         process.env.ENQUIRY_NOTIFICATION_EMAIL ||
         settings?.contact?.email ||
         DEFAULT_ENQUIRY_RECIPIENT,
-      fromEmail: process.env.ENQUIRY_FROM_EMAIL || 'Shena Works <onboarding@resend.dev>',
+      fromEmail:
+        process.env.EMAIL_FROM ||
+        process.env.ENQUIRY_FROM_EMAIL ||
+        'Shena Works <onboarding@resend.dev>',
     })
 
     notificationPromises.push(

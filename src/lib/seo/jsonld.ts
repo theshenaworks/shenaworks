@@ -1,7 +1,7 @@
 import type { FaqItem, SiteSettingsRecord } from '@/types/content'
 import type { BreadcrumbItem } from '@/components/ui/Breadcrumb'
 
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://shenaworksltd.com'
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.shenaworksltd.com'
 export const ORG_ID = `${SITE_URL}/#organization`
 
 export function buildOrganizationJsonLd(settings?: SiteSettingsRecord) {

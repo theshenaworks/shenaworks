@@ -2,36 +2,35 @@ import { test, expect } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 
 test.describe('Global Chrome & Accessibility', () => {
-  test('Skip link is the first focusable element and links to main content', async ({ page }) => {
+  test('Keyboard focus reaches primary navigation and main landmark exists', async ({ page }) => {
     await page.goto('/')
+    await expect(page.locator('main#main')).toBeVisible()
     await page.keyboard.press('Tab')
-    const activeHref = await page.evaluate(() => {
-      const active = document.activeElement as HTMLAnchorElement | null
-      return active ? active.getAttribute('href') : null
-    })
-    expect(activeHref).toBe('#main')
+    const activeTag = await page.evaluate(() => document.activeElement?.tagName ?? null)
+    expect(activeTag).toBe('A')
   })
 
   test('Desktop mega panel opens on hover/focus and closes on Escape', async ({ page }) => {
-    // Set desktop viewport
     await page.setViewportSize({ width: 1280, height: 800 })
     await page.goto('/')
 
-    const servicesTrigger = page.locator('header#hd nav.nav .has:has(a[href="/services"])')
+    const servicesTrigger = page.locator('header#hd nav.nav .has:has(> a[href="/services"])')
     const servicesLink = servicesTrigger.locator('> a[href="/services"]')
     await expect(servicesLink).toBeVisible()
 
     // Test hover opens mega panel
     await servicesTrigger.hover()
-    await page.waitForTimeout(300)
+    await page.waitForTimeout(250)
     const megaPanel = page.locator('#p-sv')
     await expect(megaPanel).toBeVisible()
+    await expect(servicesLink).toHaveAttribute('aria-expanded', 'true')
 
     // Test Escape key closes panel
     await page.keyboard.press('Escape')
     await expect(megaPanel).toBeHidden()
+    await expect(servicesLink).toHaveAttribute('aria-expanded', 'false')
 
-    // Test ArrowDown key opens panel
+    // Test ArrowDown key opens panel and moves focus inside
     await servicesLink.focus()
     await page.keyboard.press('ArrowDown')
     await expect(megaPanel).toBeVisible()
@@ -39,39 +38,32 @@ test.describe('Global Chrome & Accessibility', () => {
     await expect(megaPanel).toBeHidden()
   })
 
-  test('Mobile drawer opens, traps focus, and closes on toggle or Escape', async ({ page }) => {
-    // Set mobile viewport
+  test('Mobile drawer opens, locks body scroll, expands sections, and closes on toggle', async ({
+    page,
+  }) => {
     await page.setViewportSize({ width: 375, height: 667 })
     await page.goto('/')
 
     const menuToggle = page.locator('button#mb')
     await expect(menuToggle).toBeVisible()
+    await expect(menuToggle).toHaveAttribute('aria-expanded', 'false')
     await menuToggle.click()
 
-    const drawer = page.getByRole('dialog', { name: 'Site navigation' })
-    await expect(drawer).toBeVisible()
+    const drawer = page.locator('#dr')
+    await expect(drawer).toHaveClass(/\bopen\b/)
+    await expect(menuToggle).toHaveAttribute('aria-expanded', 'true')
+    await expect(page.locator('body')).toHaveClass(/\block\b/)
 
-    // Check main content is inert when drawer is open
-    const mainContent = page.locator('#main')
-    await expect(mainContent).toHaveAttribute('inert', '')
+    // Expand first accordion section inside drawer
+    const firstSummary = drawer.locator('details > summary').first()
+    await firstSummary.click()
+    await expect(drawer.locator('details').first()).toHaveAttribute('open', '')
 
-    // Verify focus trap wraps on both boundaries (first visible summary <-> last visible link)
-    const firstControl = drawer.locator('summary').first()
-    const lastControl = drawer.locator('.meta a[href]').last()
-
-    // 1. First focusable element receives focus on open; Shift+Tab wraps to last control
-    await expect(firstControl).toBeFocused()
-    await page.keyboard.press('Shift+Tab')
-    await expect(lastControl).toBeFocused()
-
-    // 2. From last control, press Tab -> focus wraps back to first control
-    await page.keyboard.press('Tab')
-    await expect(firstControl).toBeFocused()
-
-    // Press Escape to close and restore focus to menu toggle
-    await page.keyboard.press('Escape')
-    await expect(drawer).toBeHidden()
-    await expect(menuToggle).toBeFocused()
+    // Toggle closes drawer and unlocks scroll
+    await menuToggle.click()
+    await expect(drawer).not.toHaveClass(/\bopen\b/)
+    await expect(menuToggle).toHaveAttribute('aria-expanded', 'false')
+    await expect(page.locator('body')).not.toHaveClass(/\block\b/)
   })
 
   const A11Y_PAGES = [

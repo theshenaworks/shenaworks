@@ -137,12 +137,15 @@ export function EnquiryForm({
   useEffect(() => {
     if (!siteKey || typeof window === 'undefined') return
 
+    const getTurnstile = () =>
+      (window as unknown as { turnstile?: { render: (el: HTMLElement, opts: Record<string, unknown>) => void } })
+        .turnstile
+
     const renderWidget = () => {
-      // @ts-expect-error Cloudflare Turnstile global
-      if (window.turnstile && turnstileContainerRef.current) {
+      const api = getTurnstile()
+      if (api && turnstileContainerRef.current) {
         try {
-          // @ts-expect-error Cloudflare Turnstile global
-          window.turnstile.render(turnstileContainerRef.current, {
+          api.render(turnstileContainerRef.current, {
             sitekey: siteKey,
             callback: (token: string) => {
               setTurnstileToken(token)
@@ -158,8 +161,7 @@ export function EnquiryForm({
       }
     }
 
-    // @ts-expect-error Cloudflare Turnstile global
-    if (window.turnstile) {
+    if (getTurnstile()) {
       renderWidget()
     } else {
       const script = document.createElement('script')

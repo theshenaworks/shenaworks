@@ -9,6 +9,10 @@
 /test-results
 /.lighthouseci
 /docs/screenshots
+/.parity
+/public/parity
+/parity-report
+/parity-results
 
 # Next.js
 /.next/

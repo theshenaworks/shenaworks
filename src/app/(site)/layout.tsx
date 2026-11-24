@@ -1,109 +1,73 @@
 import React from 'react'
 import type { Metadata } from 'next'
-import localFont from 'next/font/local'
-import '@/styles/globals.css'
+import Script from 'next/script'
 import '@/styles/site.css'
-import { LogoSprite } from '@/components/ui/LogoSprite'
-import { Header } from '@/components/ui/Header'
-import { MobileDrawer } from '@/components/ui/MobileDrawer'
-import { Footer } from '@/components/ui/Footer'
-import { MobileActionBar } from '@/components/ui/MobileActionBar'
-import { CookieBanner } from '@/components/ui/CookieBanner'
-import { AnalyticsLoader } from '@/components/ui/AnalyticsLoader'
-import { NavigationProvider } from '@/components/ui/NavigationContext'
-import { Scrim } from '@/components/ui/Scrim'
-
-const roboto = localFont({
-  src: [
-    {
-      path: '../../../public/fonts/roboto-v32-latin-400.woff2',
-      weight: '400',
-      style: 'normal',
-    },
-    {
-      path: '../../../public/fonts/roboto-v32-latin-400italic.woff2',
-      weight: '400',
-      style: 'italic',
-    },
-    {
-      path: '../../../public/fonts/roboto-v32-latin-700.woff2',
-      weight: '700',
-      style: 'normal',
-    },
-  ],
-  variable: '--font-roboto',
-  display: 'swap',
-})
-
-const robotoCondensed = localFont({
-  src: [
-    {
-      path: '../../../public/fonts/roboto-condensed-v27-latin-400.woff2',
-      weight: '400',
-      style: 'normal',
-    },
-    {
-      path: '../../../public/fonts/roboto-condensed-v27-latin-700.woff2',
-      weight: '700',
-      style: 'normal',
-    },
-  ],
-  variable: '--font-roboto-condensed',
-  display: 'swap',
-})
+import { LogoSprite } from '@/components/site/LogoSprite'
+import { Scrim } from '@/components/site/Scrim'
+import { SiteHeader } from '@/components/site/SiteHeader'
+import { MobileDrawer } from '@/components/site/MobileDrawer'
+import { SiteFooter, type SiteChromeLiveProps } from '@/components/site/SiteFooter'
+import { MobileActionBar } from '@/components/site/MobileActionBar'
+import { SiteChromeClient } from '@/components/site/SiteChromeClient'
+import {
+  getPublishedCredentials,
+  getPublishedLocations,
+  getPublishedPosts,
+  getSiteSettings,
+} from '@/lib/payload'
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://shenaworksltd.com'),
-  title: {
-    default: 'Road & Building Contractors in Meru and Nairobi | Shena Works',
-    template: '%s',
-  },
-  description:
-    'Shena Works builds roads, cabro paving, drainage and buildings across Meru, Nairobi and Kenya, with its own excavators, graders and rollers. Request a quote.',
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.shenaworksltd.com'),
   icons: {
     icon: '/brand/favicon.svg',
   },
 }
 
-/**
- * Root layout for the public site (Next.js 16 Best Practices Architecture).
- * - Optimized local fonts via next/font/local (zero CLS, preloaded).
- * - Inlines logo sprite once.
- * - Emits exact shell DOM hierarchy matching approved design.
- * - Declarative React navigation, drawer, form, and gallery components.
- */
 export default async function SiteLayout({ children }: { children: React.ReactNode }) {
+  const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || process.env.NEXT_PUBLIC_GA_ID || ''
+
+  let liveChrome: SiteChromeLiveProps | undefined
+  if (process.env.PARITY !== '1') {
+    try {
+      const [settings, locations, posts, credentials] = await Promise.all([
+        getSiteSettings(),
+        getPublishedLocations(),
+        getPublishedPosts(),
+        getPublishedCredentials(),
+      ])
+      liveChrome = {
+        phoneDisplay: settings.contact.phoneDisplay,
+        phoneE164: settings.contact.phoneE164,
+        whatsappNumber: settings.contact.whatsappNumber,
+        email: settings.contact.email,
+        hasNairobi: locations.some((l) => l.slug === 'nairobi'),
+        hasInsights: posts.length > 0,
+        hasCredentials: credentials.length > 0,
+        linkedinUrl: settings.social.linkedinUrl,
+        facebookUrl: settings.social.facebookUrl,
+      }
+    } catch {
+      // Allow error boundaries (error.tsx) to render chrome even if Payload is unreachable.
+    }
+  }
+
   return (
-    <html
-      lang="en-KE"
-      className={`${roboto.variable} ${robotoCondensed.variable}`}
-      suppressHydrationWarning
-    >
-      <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: 'document.documentElement.setAttribute("data-js", "");',
-          }}
-        />
-      </head>
+    <html lang="en-KE" suppressHydrationWarning>
       <body>
-        <NavigationProvider>
-          <a
-            href="#main"
-            className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[9999] focus:bg-white focus:text-[var(--ink-900)] focus:px-4 focus:py-3 focus:font-bold focus:outline-2 focus:outline-[var(--accent-500)]"
-          >
-            Skip to main content
-          </a>
-          <LogoSprite />
-          <Scrim />
-          <Header />
-          <MobileDrawer />
-          <main id="main">{children}</main>
-          <Footer />
-          <MobileActionBar />
-          <CookieBanner />
-          <AnalyticsLoader />
-        </NavigationProvider>
+        <LogoSprite />
+        <Scrim />
+        <SiteHeader live={liveChrome} />
+        <MobileDrawer live={liveChrome} />
+        {children}
+        <SiteFooter live={liveChrome} />
+        <MobileActionBar live={liveChrome} />
+        <SiteChromeClient />
+        {gaId ? (
+          <Script id="sw-ga-id" strategy="afterInteractive">
+            {`window.SW_GA_ID=${JSON.stringify(gaId)};`}
+          </Script>
+        ) : null}
+        <Script src="/cookie-banner.js" strategy="afterInteractive" />
       </body>
     </html>
   )

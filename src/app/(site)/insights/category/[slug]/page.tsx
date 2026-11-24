@@ -72,6 +72,7 @@ export default async function InsightsCategoryPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
       />
+      <main id="main">
 
       <div className="ph-head">
         <div className="wrap">
@@ -100,6 +101,7 @@ export default async function InsightsCategoryPage({
       />
 
       <CtaBand settings={settings} />
+      </main>
     </>
   )
 }

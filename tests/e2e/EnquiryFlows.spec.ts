@@ -3,40 +3,41 @@ import { test, expect } from '@playwright/test'
 test.describe('Enquiry Flows', () => {
   test('Submitting empty form triggers error banner with field anchors', async ({ page }) => {
     await page.goto('/contact')
-    await page.click('button[type="submit"]')
+    await page.click('#sb')
 
-    // Error banner should be visible
-    const errorBanner = page.locator('text=Please fix')
-    await expect(errorBanner).toBeVisible()
+    // Error summary banner should be visible with links to required fields
+    const summary = page.locator('#sum')
+    await expect(summary).toBeVisible()
+    await expect(summary).toContainText('Please fix')
 
-    // Required fields are marked
-    await expect(page.locator('#error-name')).toBeVisible()
-    await expect(page.locator('#error-phone')).toBeVisible()
-    await expect(page.locator('#error-service')).toBeVisible()
-    await expect(page.locator('#error-consent')).toBeVisible()
+    // Required fields are marked invalid with inline error spans
+    await expect(page.locator('#name-e')).toBeVisible()
+    await expect(page.locator('#phone-e')).toBeVisible()
+    await expect(page.locator('#service-e')).toBeVisible()
+    await expect(page.locator('#sl a[href="#consent"]')).toBeVisible()
   })
 
   test('Submitting a project quote (F1) completes and redirects to thank-you', async ({ page }) => {
     await page.goto('/contact')
 
     // Blur validation check on phone field
-    await page.fill('#field-phone', '123')
-    await page.locator('#field-name').focus()
-    await expect(page.locator('#error-phone')).toBeVisible()
+    await page.fill('#phone', '123')
+    await page.locator('#name').focus()
+    await expect(page.locator('#phone-e')).toBeVisible()
 
-    await page.fill('#field-name', 'John Mwangi')
-    await page.fill('#field-phone', '0712 345 678')
-    await page.locator('#field-name').focus()
-    await expect(page.locator('#error-phone')).not.toBeVisible()
+    await page.fill('#name', 'John Mwangi')
+    await page.fill('#phone', '0712 345 678')
+    await page.locator('#name').focus()
+    await expect(page.locator('#phone-e')).not.toBeVisible()
 
-    await page.fill('#field-email', 'john@example.com')
-    await page.fill('#field-organisation', 'Meru Highlands Farm')
-    await page.selectOption('#field-service', 'road-construction-and-earthworks')
-    await page.fill('#field-location', 'Makutano, Meru')
-    await page.fill('#field-message', 'We need a 1.2km access road formed, cambered and compacted.')
-    await page.check('#field-consent')
+    await page.fill('#cf input[name="email"]', 'john@example.com')
+    await page.fill('#org', 'Meru Highlands Farm')
+    await page.selectOption('#service', 'road-construction-and-earthworks')
+    await page.fill('#location', 'Makutano, Meru')
+    await page.fill('#message', 'We need a 1.2km access road formed, cambered and compacted.')
+    await page.check('#consent')
 
-    await page.click('button[type="submit"]')
+    await page.click('#sb')
 
     await page.waitForURL('**/thank-you?type=project**', { timeout: 30000 })
     await expect(page.locator('h1')).toContainText('Thank you')
@@ -45,23 +46,23 @@ test.describe('Enquiry Flows', () => {
   test('Pre-filled machine hire flow (F2) loads machine preset and submits successfully', async ({
     page,
   }) => {
-    await page.goto('/contact?type=hire&equipment=crawler-excavator')
+    await page.goto('/contact?type=hire&equipment=any-excavator')
 
-    // Machine select should be pre-selected to crawler-excavator
-    await expect(page.locator('input[value="hire"]')).toBeChecked()
-    await expect(page.locator('#field-equipment')).toHaveValue('crawler-excavator')
+    // Machine select should be pre-selected to any-excavator
+    await expect(page.locator('input[name="type"][value="hire"]')).toBeChecked()
+    await expect(page.locator('#equipment')).toHaveValue('any-excavator')
 
-    await page.fill('#field-name', 'David Kirimi')
-    await page.fill('#field-phone', '+254 745 613 252')
-    await page.fill('#field-location', 'Nanyuki town')
+    await page.fill('#name', 'David Kirimi')
+    await page.fill('#phone', '+254 745 613 252')
+    await page.fill('#location', 'Nanyuki town')
 
     // Hire start date (tomorrow)
     const tomorrow = new Date(Date.now() + 86400000).toISOString().slice(0, 10)
-    await page.fill('#field-hireStart', tomorrow)
-    await page.selectOption('#field-hireDuration', '1–2 weeks')
-    await page.check('#field-consent')
+    await page.fill('#start', tomorrow)
+    await page.selectOption('#dur', '1–2 weeks')
+    await page.check('#consent')
 
-    await page.click('button[type="submit"]')
+    await page.click('#sb')
 
     await page.waitForURL('**/thank-you?type=hire**', { timeout: 30000 })
     await expect(page.locator('h1')).toContainText('Thank you')
