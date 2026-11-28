@@ -1,4 +1,5 @@
 import { SiteImage } from '@/components/site/SiteImage'
+import { LocationMapBox } from '@/components/site/LocationMapBox'
 import Link from 'next/link'
 /* eslint-disable @next/next/no-img-element */
 import { resolveParityImg } from '@/lib/parityImages'
@@ -13,6 +14,7 @@ export interface LocationViewData {
   officeSubtitle: string
   address?: string
   directionsUrl?: string
+  mapEmbedUrl?: string
   hours?: string
   phoneDisplay: string
   phoneHref: string
@@ -130,11 +132,19 @@ export function LocationView({
                 </p>
               ) : null}
             </div>
-            <div className="mapbox" role="img" aria-label="Map placeholder">
-              <p className="sm">
-                The map appears here once the office address is confirmed. Maps are provided by Google and may set cookies.
-              </p>
-            </div>
+            {parityMode ? (
+              <div className="mapbox" role="img" aria-label="Map placeholder">
+                <p className="sm">
+                  The map appears here once the office address is confirmed. Maps are provided by Google and may set cookies.
+                </p>
+              </div>
+            ) : (
+              <LocationMapBox
+                mapEmbedUrl={data.mapEmbedUrl}
+                town={data.town}
+                directionsUrl={data.directionsUrl}
+              />
+            )}
           </div>
         </section>
 

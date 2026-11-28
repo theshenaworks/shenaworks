@@ -103,4 +103,8 @@ jobs:
             fi
             sleep 1
           done
+          # Warm SSR + Next.js image optimization cache before single-run LHCI
+          for path in "/" "/services/road-construction-and-earthworks" "/projects/the-black-perch-lounge" "/equipment"; do
+            curl -fsS "http://127.0.0.1:3000${path}" >/dev/null 2>&1 || true
+          done
           pnpm lhci

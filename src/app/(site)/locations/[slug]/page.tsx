@@ -80,8 +80,18 @@ export default async function LocationPage({
           streetAddress: location.address,
           addressLocality: location.town,
           addressRegion: location.county,
+          ...(location.slug === 'meru' ? { postalCode: '60200' } : {}),
           addressCountry: 'KE',
         },
+        ...(location.slug === 'meru'
+          ? {
+              geo: {
+                '@type': 'GeoCoordinates',
+                latitude: 0.0543804,
+                longitude: 37.6410162,
+              },
+            }
+          : {}),
         areaServed: location.county,
       },
       buildBreadcrumbJsonLd(breadcrumbs, path),
@@ -109,6 +119,7 @@ export default async function LocationPage({
           officeSubtitle: location.slug === 'meru' ? 'Headquarters and plant yard' : 'Branch office',
           address: location.address,
           directionsUrl: location.directionsUrl,
+          mapEmbedUrl: location.mapEmbedUrl || undefined,
           hours: location.hours,
           phoneDisplay,
           phoneHref,

@@ -48,3 +48,4 @@ next-env.d.ts
 /newton_muthee_profile.md
 /shena_works_company_profile.md
 /references/
+.env*

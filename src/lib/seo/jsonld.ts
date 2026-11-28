@@ -32,9 +32,16 @@ export function buildOrganizationJsonLd(settings?: SiteSettingsRecord) {
         ],
         address: {
           '@type': 'PostalAddress',
+          streetAddress: 'Milimani, Nakumatt Road',
           addressLocality: 'Meru',
           addressRegion: 'Meru County',
+          postalCode: '60200',
           addressCountry: 'KE',
+        },
+        geo: {
+          '@type': 'GeoCoordinates',
+          latitude: 0.0543804,
+          longitude: 37.6410162,
         },
       },
       {
